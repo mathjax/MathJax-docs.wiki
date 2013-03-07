@@ -1,3 +1,5 @@
+<https://groups.google.com/d/topic/mathjax-users/9HFG2Btm4OU/discussion>
+
 Hello,
 
 I ran into a strange error - I was testing my MathJax rendered content on an ipad with meta tag
@@ -40,4 +42,3 @@ I will check into it further and see about a work-around.  For now, you can disa
 This is prevent MathJax from trapping the double-taps and should make pinching work properly again.
 
 Davide
-
