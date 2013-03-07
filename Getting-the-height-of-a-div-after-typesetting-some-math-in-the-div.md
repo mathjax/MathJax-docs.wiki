@@ -8,6 +8,7 @@ can I do it?)))
 
 Probably the best idea is to wrap the math expression in a separate <div> with an ID attribute, then get the cleintHeight of that <div> after the math has been typeset.  In order to make sure you don't try to get the height until after the math is typeset, you should push the code that uses the clientHeight onto the MathJax processing queue.  Consider, for example, the following test HTML page:
 
+```
 <!doctype html>
 <html>
 <head>
@@ -26,6 +27,7 @@ MathJax.Hub.Queue(function () {
 <div id="myresultdiv"></div>
 </body>
 </html>
+```
 
 For me, this page displays "math div height: 71 pixels" (actually the clientHeight of the enclosing "mymathdiv").  Other browsers may give somewhat different results, though.  I hope this helps.
 
