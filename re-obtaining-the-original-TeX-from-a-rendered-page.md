@@ -47,8 +47,7 @@ it could be done with some javascript code.  For instance, adding
 to the <head> section of your page, and
 
         <label>
-          <input type="checkbox" onchange="showTypeset(this.value)"  
-checked="checked" />
+          <input type="checkbox" onchange="showTypeset(this.value)"  checked="checked" />
           Show Typeset Mathematics
         </label>
 
