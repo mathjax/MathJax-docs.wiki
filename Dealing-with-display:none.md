@@ -1,4 +1,35 @@
-<https://groups.google.com/forum/#!msg/mathjax-users/NCzCDDgv9j8/ziemT7-Gs5kJ>
+# replacing with hidden etc
+
+
+See here for an example:  http://aperiodical.com/2012/04/inclusion-and-exclusion-and-the-new-gmat/ (click the link "click for a spoiler") 
+
+It seems that inline maths which is inside a div which is hidden when the page loads, reports its width incorrectly, leading to it bunching up against the following text. When there's a comma following the maths, the comma is drawn on top of the last character (screenshot at http://somethingorotherwhatever.com/mathjax-bad-span.jpg)
+
+I've noticed this on a few pages, and I've finally had a few other people confirm it's happening on the page I linked to above. It's the same on Chrome 18, Firefox 9 and IE8. Is there anything I can do to fix it? Would having the div not hidden but positioned at something like (-10000px,-10000p) work?
+
+Thanks,
+   Christian
+
+---
+
+By "hidden" do you mean that the CSS used is "visibility:hidden" or do you really mean "display:none"?  Within an element that has display:none set, the browser does not compute the sizes of the sub-elements, and so MathJax can't tell how big anything is.  So it does the typesetting in a separate location and then transfers the results to its actual location on the page, hoping that the environment will be similar enough to work, but there is no guarantee of that.  In particular, if the font size or family is different there, that can cause the math to not be sized appropriately, or for its bounding box to not match the math correctly.  That is what I suspect is happening in your case.
+
+One solution is to not use display:none.  You have suggested positioning it off screen, which is one possible approach.  Another would be to use
+
+	position: absolute; top: 0, left:0; width:0, height:0, overflow: hidden; visibility: hidden;
+
+so that the content is not seen, but still properly laid out so that MathJax can measure the pieces.  Then turn off those settings when you are ready to see the math.  Others have uses this approach with success.
+
+Davide
+
+---
+
+Thanks, that works. Oh, for reference: yes, it was setting display: none, not visibility:hidden.
+
+
+
+
+# Revealing+Typesetting <https://groups.google.com/forum/#!msg/mathjax-users/NCzCDDgv9j8/ziemT7-Gs5kJ>
 
 When calling MathJax.Hub.Typeset() on a div where css display is set to "none", the result of the rendering is in some cases overlapping. Please take a look at the this image http://i42.tinypic.com/2605pif.png and notice the "y" before the "to solve the problem". 
 The "Question:" content had display:block, while the "Step 1" div had it's display set to "none" when Typeset() was called on the whole div surrounding both of them. 
