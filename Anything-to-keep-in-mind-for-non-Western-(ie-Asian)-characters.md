@@ -1,3 +1,7 @@
+From https://groups.google.com/d/msg/mathjax-users/qsF0sppcjrc/pKlVcGxvOEAJ
+
+---
+
 > Is there anything I need to keep in mind if I'm using MathJax to display math that includes Japanese/Chinese/Korean characters (such as some textual label in an <mtext> element)? Which font(s) does MathJax use for such characters? Is that configurable?
 
 The MathJax web fonts do not include CJK characters, so if they are used within your math (like in an <mtext> element or \text{} command), MathJax will see them as unknown characters, and so will use a list of fonts in hopes that one of them will contain the desired characters.  This list is stored in the "undefinedFamily" parameter of the HTML-CSS and SVG sections of your MathJax configuration, so you can specify the fonts you want to try.  There is no guarantee that the viewer has these fonts installed, however.
