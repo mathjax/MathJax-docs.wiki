@@ -1,0 +1,22 @@
+From https://groups.google.com/d/msg/mathjax-users/P4sza2rv1x0/ogfHNGyPVp0J
+
+---
+
+hey, i have a document in office 2007 having lots of maths eqns. inside tabels.
+now i want to see this doc page as it is in browser,what to so so that it will show tables and eqns. properly.
+
+what i have tried:i have converted all eqns in to MathMl using Mathtype.
+now if i select all and copy paste the content in html page it shows all mixup with no tables(but showing eqns. properly)
+if i convert this mathml doc in to html it doesn't do anything it shows web page same as doc with MathMl tags with tables(ie. doc written in mathml)
+problems seems to be:1.mathml conversion doesn't do any thing with table and 2. html conversion of MathMl document doesn't do any thing with mathml content(takes it text).
+
+now what to do,so that eqns. as well as comes together properly in web page ??
+reply asap,and an advance thanks.
+
+---
+
+There may be better ways these days but an old posting of mine gives one way:
+
+http://dpcarlisle.blogspot.co.uk/2007/04/xhtml-and-mathml-from-office-20007.html
+
+David Carlisle
