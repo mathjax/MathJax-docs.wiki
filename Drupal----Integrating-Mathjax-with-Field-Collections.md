@@ -1,3 +1,7 @@
+From https://groups.google.com/d/msg/mathjax-users/fE2NQew_uLo/TOjihEPMAbYJ
+
+---
+
 Thank you both, Peter and David, for all your help.  I was able to locate the error in the apache log files and I am investigating what happened.  It appears that the error is occurring within the PHP code for the field collection module.  If I learn anything useful about using Drupal, Mathjax and Field Collections or if I have any further questions regarding Mathjax in this issue I will be sure to post them here.
 
 --- 
