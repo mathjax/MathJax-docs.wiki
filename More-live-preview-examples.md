@@ -3,7 +3,7 @@ From https://groups.google.com/d/msg/mathjax-users/nDQ3PtJdaaM/UzYLI03oUtsJ
 ---
 
 The example that Peter put together may be more complicated than what you need.  The double-buffering that it uses is not really needed when you have a single expression that is being typeset.  You could simply have changed the "onchange" to "onkeyup" in the original example I suggested in order to get the typesetting to occur for each letter typed.  Here is a complete example:
-
+```
 	<!DOCTYPE html>
 	<html>
 	<head>
@@ -76,7 +76,7 @@ The example that Peter put together may be more complicated than what you need. 
 	
 	</body>
 	</html>
-
+```
 Hope that helps.
 
 Davide
@@ -84,7 +84,7 @@ Davide
 ---
 
 OK, here is one that shows how to handle two separate input and output areas.  I'll let you work out how to incorporate it into your slides.
-
+```
 	<!DOCTYPE html>
 	<html>
 	<head>
@@ -172,5 +172,5 @@ OK, here is one that shows how to handle two separate input and output areas.  I
 	
 	</body>
 	</html>
-
+```
 Davide
