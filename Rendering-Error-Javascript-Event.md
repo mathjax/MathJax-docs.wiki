@@ -1,4 +1,4 @@
-From
+From https://groups.google.com/d/msg/mathjax-users/ct4drdifuyI/qPJBqdG6aFQJ
 
 ---
 
