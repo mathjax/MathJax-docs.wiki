@@ -16,3 +16,13 @@ to your HTML file somewhere before the script that loads MathJax.js itself.  The
 
 Davide
 ---
+
+
+From https://groups.google.com/d/msg/mathjax-users/NSLX6psnRLM/N1zOGpXmFbgJ
+
+AsciiMath doesn't seem to have a symbol for complement (what would be   
+produced by \complement in TeX0, but you can use the Unicode reference   
+directly.  Since that symbol is at U+2201, you can use `&#x2201;_A B`   
+to get the result you are looking for. 
+
+Davide 
