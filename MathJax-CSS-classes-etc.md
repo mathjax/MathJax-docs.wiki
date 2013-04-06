@@ -1,6 +1,7 @@
 > A frequent topic: HTML output and CSS clashing.
 
----
+# MathJax vs pygments
+
 
 MathJax color and Pygments code highlighting  https://groups.google.com/d/msg/mathjax-users/LgwIpABeP1A/7QhwZ8jGRm8J 
 
@@ -47,4 +48,32 @@ regards,
 
 Simon
 
+
+# underline mathml code in hyper link tags
+
+> From https://groups.google.com/d/msg/mathjax-users/hs0ShgNvTqk/iMDWBoouXcEJ
+
+If you are using MathJax's HTML-CSS output, then try
+
+        .MathJax a:hover, .MathJax a:active {
+
+            color: red;
+            text-decoration: underline ! important;
+        }
+
+instead.  I think that should work for you.
+
 ---
+
+OK, I thought you were using href's within the math itself, while you are putting the link outside the math.  In that case, use
+
+	a:hover .MathJax *, a:active .MathJax * {
+	  color: red;
+	  text-decoration: underline ! important;
+	} 
+
+I think that will do it for you (for HTML-CSS output).
+
+---
+
+MathJax creates its own stylesheets dynamically when it runs.  The data for the styles are configurable, and you can find the defaults in the various output jax code.  For example, the styles for ".MathJax" are defined in the MathJax/unpacked/jax/output/HTML-CSS/jax.js file starting at line 196.
