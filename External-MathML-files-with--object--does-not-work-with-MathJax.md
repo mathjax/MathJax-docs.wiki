@@ -3,7 +3,7 @@ From https://groups.google.com/d/msg/mathjax-users/5VOt3rJXHms/X1_ovYTCm5MJ
 ---
 
 Is there a way that I can embed external MathML files in a HTML 
-document? Usually I would do it with <object>. Sadly this seems not to 
+document? Usually I would do it with `<object>`. Sadly this seems not to 
 work with MathJax. Is there another way?
 
 ---
