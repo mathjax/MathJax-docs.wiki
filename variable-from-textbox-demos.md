@@ -11,11 +11,10 @@ After you set the contents of the div to contain new mathematics, you need to te
         <script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
         <script type="text/javascript">
         function getone() {
-          var des;
           var step = 1;
           var txt1 = parseFloat(document.getElementById("txt1").value);
-          var equation1 = "\\[ \\newcommand{\\cvval}{" + txt1 + "} \\]" + "<br/>";
-          var equation2 = "\\[ \\mathrm{k\\,=\\,\\frac{C_p}{\\cvval}} \\]";
+          var equation1 = "$$ \\newcommand{\\cvval}{" + txt1 + "} $$<br/>";
+          var equation2 = "$$ \\mathrm{k\\,=\\,\\frac{C_p}{\\cvval}} $$";
           document.getElementById('divid_des').innerHTML =  equation1 + equation2;
           MathJax.Hub.Queue(["Typeset",MathJax.Hub,'divid_des']);
         }
@@ -23,15 +22,15 @@ After you set the contents of the div to contain new mathematics, you need to te
         
         </head>
         <body>
-        <input type="textbox" id="txt1"/>
-        <input type="textbox" id="txt2"/>
+        <input type="textbox" id="txt1" />
+        <input type="textbox" id="txt2" />
         
-        <input type="button" value="click" onclick="getone()"/>
+        <input type="button" value="click" onclick="getone()" />
         <br />
         <br />
         <br />
         
-        <div id="divid">\[ \mathrm{k\,=\,\frac{C_p}{C_v}} \]</div>
+        <div id="divid">$$ \mathrm{k\,=\,\frac{C_p}{C_v}} $$</div>
         <div lang="latex" id="divid_des"></div>
         
         </body>
@@ -48,11 +47,10 @@ If you are really going to be replacing the contents of the SAME div over and ov
         <script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
         <script type="text/javascript">
         function getone() {
-          var des;
           var step = 1;
           var txt1 = parseFloat(document.getElementById("txt1").value);
-          var equation1 = "\\[ \\newcommand{\\cvval}{" + txt1 + "} \\]" + "<br/>";
-          var equation2 = "\\[ \\mathrm{k\\,=\\,\\frac{C_p}{\\cvval}} \\]";
+          var equation1 = "$$ \\newcommand{\\cvval}{" + txt1 + "} $$<br/>";
+          var equation2 = "$$ \\mathrm{k\\,=\\,\\frac{C_p}{\\cvval}} $$";
           document.getElementById('divid_des').innerHTML = equation1 + equation2;
           return MathJax.Hub.Typeset('divid_des');
         }
@@ -60,16 +58,16 @@ If you are really going to be replacing the contents of the SAME div over and ov
         
         </head>
         <body>
-        <input type="textbox" id="txt1"/>
-        <input type="textbox" id="txt2"/>
+        <input type="textbox" id="txt1" />
+        <input type="textbox" id="txt2" />
         
-        <input type="button" value="click" onclick="MathJax.Hub.Queue(getone)"/>
+        <input type="button" value="click" onclick="MathJax.Hub.Queue(getone)" />
 
         <br />
         <br />
         <br />
         
-        <div id="divid">\[ \mathrm{k\,=\,\frac{C_p}{C_v}} \]</div>
+        <div id="divid">$$ \mathrm{k\,=\,\frac{C_p}{C_v}} $$</div>
         <div lang="latex" id="divid_des"></div>
         
         </body>
