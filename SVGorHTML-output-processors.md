@@ -72,7 +72,6 @@ Here is a navigator.appVersion test that probably will work for you:
           if (noSVG) {
             HUB.Register.StartupHook("End Config",function () {
               var settings = HUB.config.menuSettings;
-
               if (!settings.renderer) {settings.renderer = "HTML-CSS"}
             });
           }
