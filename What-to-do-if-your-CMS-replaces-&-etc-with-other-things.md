@@ -12,7 +12,7 @@ To do that, add
           }
         });
 
-after your MathJax.Hub.Config() call.
+after your `MathJax.Hub.Config()` call.
 
 Note however, that you have several problems with your setup.  First, you load MathJax.js twice (there are two separate script tags that reference MathJax.js).  While MathJax is smart enough to only run once, this can cause MathJax.js to be downloaded twice in some browsers.  Second, your configuration script should come BEFORE the script that loads MathJax.js, and it should have `type="text/x-mathjax-config"` not `type="text/javascript"`.  MathJax will load and execute the script at the appropriate time.  If you put it after the script that loads mathJax, it may not execute at the proper time during MathJax's configuration process.  See
 
