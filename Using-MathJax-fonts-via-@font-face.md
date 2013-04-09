@@ -14,7 +14,7 @@ Third, MathJax scales its output so that the ex-height of the MathJax fonts matc
 
 Fourth, because the MathJax fonts are scaled up, that would cause the lines containing math to be taller than usual, so I have set line-height to a smaller value for the MathJax fonts.  This again would be dynamically handled by MathJax (which would clip the math to the proper size -- we aren't doing that here).
 
-Finally, you need to mark the mathematics within your document with SPAN's that invoke the MathJax fonts that we have set up.  See the example.  Since this is much more typing than adding the \(...\), I don't see why this approach would be preferred, but you can do it if you want to.  Note that you have to know which font (italic or regular) to use, and if you had several characters on one expression, you might need to switch between them.
+Finally, you need to mark the mathematics within your document with SPAN's that invoke the MathJax fonts that we have set up.  See the example.  Since this is much more typing than adding the `\​(...\​)`, I don't see why this approach would be preferred, but you can do it if you want to.  Note that you have to know which font (italic or regular) to use, and if you had several characters on one expression, you might need to switch between them.
 
 If you want to use the MathJax_Main font for the text of the document (not just the math) you can do that, but since the Greek and variable names are in the MathJax_Math-Italic font, you will still need to use SPAN's to switch from text to math, so I doubt that helps much.
 
