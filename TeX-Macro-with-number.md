@@ -28,7 +28,9 @@ they are allowed in macro names, but then they may not be used as
 digits in numbers or lengths etc.) 
 
 David 
+
 ---
+
 David beat me to it, as I was going to say essentially the same   
 thing.  I think what you want is 
 
@@ -63,7 +65,8 @@ You can add a prefilter to the TeX processing via
 will remove all the \kern -\nulldelimiterspace references in your TeX   
 equations before processing them. 
 
-Davide 
+Davide
+ 
 ---
 
 Thanks lot both David(s),
