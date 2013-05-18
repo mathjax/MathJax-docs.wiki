@@ -23,7 +23,7 @@ First, you could put the \newcommand call within math delimiters at the top of t
 
 	\(\newcommand{ABC}{before}{after}\)
 
-You can put that inside <div style="display:none">...</div> to prevent it from inserting any space into your document if you need to.
+You can put that inside `<div style="display:none">...</div>` to prevent it from inserting any space into your document if you need to.
 
 This requires the definition to be part of the page, but you can also arrange for it to be included as part of the configuration if you prefer.  
 Alternatively, you can use the Environment() command of the TeX input jax.  This requires that you load the newcommand.js extension and wait for that to load before using the Enviroment() command (since it is part of that package).  This is illustrated in the example below.  Here, you pass the environment name, the before-text, the after-text and the number of arguments.  Note that since these are javascript strings, you must double the backslashes in the before and after strings.
