@@ -1,0 +1,15 @@
+From https://groups.google.com/d/msg/mathjax-users/-AP8s7AVpLo/9-KtqDd0YUsJ
+
+---
+
+Hi,
+please help "how can i use mathjax in tikiwiki 9.1" i try it but now suceed.
+
+Many thanks for your support
+
+---
+
+Here is also some information that might be useful:
+
+	http://doc.tiki.org/MathJax
+
