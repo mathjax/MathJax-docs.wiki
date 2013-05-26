@@ -39,7 +39,7 @@ MathJax.Hub.Config({
  TeX: {TagSide: "left"}
 });
 </script>
-````
+```
 
 Of course, you can combine the two configuration changes into one `MathJax.Hub.Config()` call (but be careful to have the commas separating this correct, with no extra one at following the last item or it won't work in some versions of IE).
 
