@@ -8,12 +8,12 @@
         });
         </script>
 
-should do that for you.  In this case, nothing will be typeset until you call Typeset() yourself.  Your button click could then use
+should do that for you.  In this case, nothing will be typeset until you call `Typeset()` yourself.  Your button click could then use
 
         MathJax.Hub.Queue(["Typeset",MathJax.Hub]);
 
-as part of its onclick handler.
+as part of its `onclick` handler.
 
-If you want other stuff on the page to be typeset but not this one div, then you could either use the elements array in your configuration to specify the sections that you DO want to be typeset, or you can use the "ignore_tex" class to prevent sections from being typeset, and then remove that class after the initial typeset is complete.
+If you want other stuff on the page to be typeset but not this one div, then you could either use the `elements` array in your configuration to specify the sections that you *do* want to be typeset, or you can use the `tex2jax_ignore` class to prevent sections from being typeset, and then remove that class after the initial typeset is complete.
 
 Davide
