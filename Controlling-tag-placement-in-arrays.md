@@ -7,8 +7,8 @@ Q2 : Source (after Davide Cervone ) :
 ``` latex
 $$ (Z) ~~~~~~~~~~~~
   \left\{ \begin{array}{l}
-    Row 1 , \\
-    Row 2 , \\
+    Row 1 , \\\\
+    Row 2 , \\\\
     Row 3 ;
   \end{array} \right.
 $$
@@ -24,9 +24,8 @@ For Q2, the best solution is to use
 ``` latex
 $$
  \left\{ \begin{array}{l}
-   Row 1 , \\
-   Row 2 , \tag{Z} \\
-
+   Row 1 , \\\\
+   Row 2 , \tag{Z} \\\\
    Row 3 ;
 \end{array} \right.
 $$
