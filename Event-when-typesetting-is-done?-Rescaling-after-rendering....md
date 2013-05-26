@@ -9,7 +9,7 @@ Greg
 
 There are two possible ways to do this.  First, you could push you action onto the MathJax command queue so that it will be performed after the initial typesetting is complete:
 
-	MathJax.Hub.Queue(funciton () {
+	MathJax.Hub.Queue(function () {
 	  ... your actions here ...
 	});
 
@@ -19,14 +19,6 @@ The second way is to use MathJax's signals to trigger an action after the typese
 	  ... your actions here ...
 	});
 
-See 
-
-	http://www.mathjax.org/docs/2.0/startup.html
-
-for the details of the signals issued during startup, and
-
-	http://cdn.mathjax.org/mathjax/latest/test/sample-signals.html
-
-for a live demo showing the signals generated, and examples of linking to them (view the source).
+See the [startup documentation](http://www.mathjax.org/docs/2.0/startup.html) for the details of the signals issued during startup, and [signal example page](http://cdn.mathjax.org/mathjax/latest/test/sample-signals.html) for a live demo showing the signals generated, and examples of linking to them (view the source).
 
 Davide
