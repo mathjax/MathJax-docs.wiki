@@ -24,4 +24,3 @@ If you want to reset the the labels and numbers, use
 See [this discussion](https://groups.google.com/d/msg/mathjax-users/cpwy5eCH1ZQ/8lKM4Ls3z4MJ) and [this one](https://groups.google.com/d/msg/mathjax-users/kzOOFw1qtxw/YdAEPJfCEXUJ) for some details.
 
 ---
-
