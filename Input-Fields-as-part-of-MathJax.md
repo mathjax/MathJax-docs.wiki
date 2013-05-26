@@ -2,9 +2,8 @@ From https://groups.google.com/d/msg/mathjax-users/ueAqvvR1F1g/doNggSQgJSoJ
 
 ---
 
-Is it possible to „insert“ an input field into a given equation display by mathjax so that the user can make an input there?
+Is it possible to insert an input field into a given equation display by mathjax so that the user can make an input there?
 
- 
 ---
 
 See
