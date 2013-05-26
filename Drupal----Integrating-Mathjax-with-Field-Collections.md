@@ -2,11 +2,11 @@ From https://groups.google.com/d/msg/mathjax-users/fE2NQew_uLo/TOjihEPMAbYJ
 
 ---
 
-Thank you both, Peter and David, for all your help.  I was able to locate the error in the apache log files and I am investigating what happened.  It appears that the error is occurring within the PHP code for the field collection module.  If I learn anything useful about using Drupal, Mathjax and Field Collections or if I have any further questions regarding Mathjax in this issue I will be sure to post them here.
+Thank you both, Peter and Davide, for all your help.  I was able to locate the error in the apache log files and I am investigating what happened.  It appears that the error is occurring within the PHP code for the field collection module.  If I learn anything useful about using Drupal, MathJax and Field Collections or if I have any further questions regarding MathJax in this issue I will be sure to post them here.
 
 --- 
 
-In case anyone is curious, the function that breaks with Mathjax enabled is shown below. The error occurs on the line indicated as "Call to undefined function (line 869 of /sites/all/modules/field_collection/field_collection.module)" which works fine when Mathjax is uninstalled or disabled.
+In case anyone is curious, the function that breaks with Mathjax enabled is shown below. The error occurs on the line indicated as "Call to undefined function (line 869 of /sites/all/modules/field_collection/field_collection.module)" which works fine when MathJax is uninstalled or disabled.
 
 ```
 /**
@@ -88,15 +88,16 @@ function field_collection_field_formatter_view($entity_type, $entity, $field, $i
   return $element;
 }
 ```
+
 ---
 
 Here is some information on this:
 
-        http://drupal.org/node/1448594
-        http://drupal.org/node/1513406
-        http://drupal.org/node/1471840
+* http://drupal.org/node/1448594
+* http://drupal.org/node/1513406
+* http://drupal.org/node/1471840
 
-It looks like there is a patch that you can apply to fox the problem.  It doesn't seem to be related to MathJax in any way, but perhaps installing the MathJax extension updated part of your system and caused the error.
+It looks like there is a patch that you can apply to fix the problem.  It doesn't seem to be related to MathJax in any way, but perhaps installing the MathJax extension updated part of your system and caused the error.
 
 Davide
 
