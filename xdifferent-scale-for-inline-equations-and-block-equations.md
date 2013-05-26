@@ -8,7 +8,7 @@ There is nothing built in for this, but you could use something like
 <script type="text/x-mathjax-config">
 MathJax.Hub.Register.StartupHook("TeX Jax Ready",function () {
   MathJax.InputJax.TeX.prefilterHooks.Add(function (data) {
-    data.math = "\\\\large{"+data.math+"}";
+    if (!data.display) {data.math = "\\\\large{"+data.math+"}"}
   });
 });
 </script>
