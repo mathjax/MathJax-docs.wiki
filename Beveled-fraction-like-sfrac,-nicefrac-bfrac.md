@@ -1,6 +1,6 @@
 > From https://groups.google.com/d/msg/mathjax-users/u8LgFmPl8wo/cQqX4KkpQo4J
 
-MathJax doesn't have method to specify the bevelled attribute on mfrac directly from TeX, but you could define your own macro that would accomplish that.  For example
+MathJax doesn't have a method to specify the bevelled attribute on `<mfrac>` directly from TeX, but you could define your own macro that would accomplish that.  For example
 
 	<html>
 	<head>
@@ -33,6 +33,6 @@ MathJax doesn't have method to specify the bevelled attribute on mfrac directly 
 	</body>
 	</html>
 
-adds a \bfrac macro that you can use to get a bevelled fraction.  The spacing will be better than trying to use \! and super and subscripts to manage it by hand.
+adds a `\bfrac` macro that you can use to get a bevelled fraction.  The spacing will be better than trying to use `\!` and super- and subscripts to manage it by hand.
 
 Davide
