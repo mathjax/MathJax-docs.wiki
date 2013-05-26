@@ -1,6 +1,6 @@
 Hi,
 
-I am resetting equation equation numbers and typesetting using the
+I am resetting equation numbers and typesetting using the
 following code.
 
     MathJax.Hub.Queue(
@@ -13,12 +13,11 @@ error (observed with Firebug console):
 
     Can't make callback from given data
     http://cdn.mathjax.org/mathjax/latest/MathJax.js Line 29
-    ...n a.MathJax.elementJax}if(a&&a.isMathJax){while(a&&!a.jaxID)
-{a=a.parentNode}if(a...
+    ...n a.MathJax.elementJax}if(a&&a.isMathJax){while(a&&!a.jaxID){a=a.parentNode}if(a...
 
 Here is a jsfiddle URL to demonstrate this: http://jsfiddle.net/sTAPt/
 
-I fixed this using a 'firstUpdate' flag which is initialized to false.
+I fixed this using a `firstUpdate` flag which is initialized to `false`.
 
     if (firstUpdate) {
         firstUpdate = false;
@@ -40,7 +39,7 @@ to know if there is some math typeset in the page?
 ---
 
 
-The problem is that resetEquationsNumbers is defined in the AMSmath extension which isn't loaded until the main TeX input jax is loaded (which is when extensions are loaded).  That doesn't happen until the first time that TeX code needs to be processed, which isn't until the first Typeset call (which is AFTER the first resetEquationNumbers call, thus producing the error).
+The problem is that resetEquationsNumbers is defined in the AMSmath extension which isn't loaded until the main TeX input jax is loaded (which is when extensions are loaded).  That doesn't happen until the first time that TeX code needs to be processed, which isn't until the first Typeset call (which is *after* the first `resetEquationNumbers` call, thus producing the error).
 
 If you use
 
@@ -48,7 +47,6 @@ If you use
           function () {
             if (MathJax.InputJax.TeX.resetEquationNumbers) {
               MathJax.InputJax.TeX.resetEquationNumbers();
-
             }
           },
           ['Typeset', MathJax.Hub, previewArea]
@@ -63,6 +61,6 @@ Alternatively, you could load one of the predefined configurations that includes
           TeX: {equationNumbers: {autoNumber: "AMS"}},
         });
         </script>
-        <script type="text/javascript"  src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS_HTML-full"></script>
+        <script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS_HTML-full"></script>
 
-would let the original MathJax.Hub.Queue() call work.  I would recommend using a combined configuration file like this for your production system, since it will load faster than loading each file individually as is done with the in-line configuration as you currently have it.
+would let the original `MathJax.Hub.Queue()` call work.  I would recommend using a combined configuration file like this for your production system, since it will load faster than loading each file individually as is done with the in-line configuration as you currently have it.
