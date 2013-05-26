@@ -28,7 +28,7 @@ I fixed this using a `firstUpdate` flag which is initialized to `false`.
     }
     MathJax.Hub.Queue(['Typeset', MathJax.Hub, previewArea]);
 
-This ensures that I am calling resetEquationNumbers only if there is
+This ensures that I am calling `resetEquationNumbers` only if there is
 some math typeset in the page. This solves the issue as can be seen
 here: http://jsfiddle.net/gPjwy/
 
@@ -39,7 +39,7 @@ to know if there is some math typeset in the page?
 ---
 
 
-The problem is that resetEquationsNumbers is defined in the AMSmath extension which isn't loaded until the main TeX input jax is loaded (which is when extensions are loaded).  That doesn't happen until the first time that TeX code needs to be processed, which isn't until the first Typeset call (which is *after* the first `resetEquationNumbers` call, thus producing the error).
+The problem is that `resetEquationsNumbers` is defined in the AMSmath extension which isn't loaded until the main TeX input jax is loaded (which is when extensions are loaded).  That doesn't happen until the first time that TeX code needs to be processed, which isn't until the first Typeset call (which is *after* the first `resetEquationNumbers` call, thus producing the error).
 
 If you use
 
