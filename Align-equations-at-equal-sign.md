@@ -6,7 +6,7 @@ Is there a simple way to align equations at the equals sign? Its particularly us
 http://www.w3.org/TR/MathML3/chapter3.html#type.group-align but it is not working for me and I was wondering if there is a MathJax specific write up.
 
 --- 
-There are still a number of MathML3 table features that are missing from MathJax, and the <maligngroup> and related <malignmark> are among them.  For now, you will have to use <mtable> directly.  If you are working from TeX, there are the AMSmath environments like \begin{align}...\end{align} that have already been mentioned.  If you are producing MathML some other way, you will need to generate <mtable> elements like the following:
+There are still a number of MathML3 table features that are missing from MathJax, and the `<maligngroup>` and related `<malignmark>` are among them.  For now, you will have to use `<mtable>` directly.  If you are working from TeX, there are the AMSmath environments like `\begin{align}...\end{align}` that have already been mentioned.  If you are producing MathML some other way, you will need to generate `<mtable>` elements like the following:
 
 ```
 <math xmlns="http://www.w3.org/1998/Math/MathML">
