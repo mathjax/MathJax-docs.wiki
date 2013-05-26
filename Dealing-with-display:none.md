@@ -76,3 +76,9 @@ The mentioning of "position" above has nothing to do with the error, it's just f
 Yes, that looks good.  I'm not sure it is necessary to have the `position:relative` in (1), but it shouldn't cause any problems (leaving it out should cause the absolute positioned elements in (2) to move to the top, left of the page rather than the immediate container, and that might help the extra space issue as well, since they are as out of the way as they can be.  You might also explcitily put `top:0,left:0` in (2), as I think the position doesn't necessarily default to that in all browsers.
 
 Other than that, looks good.
+
+---
+
+See also [these examples](http://www.math.union.edu/locate/Cervone/talks/2013-01-12.jmm/examples.html) from a talk I gave at the Joint Math Meetings in January 2013.
+
+---
