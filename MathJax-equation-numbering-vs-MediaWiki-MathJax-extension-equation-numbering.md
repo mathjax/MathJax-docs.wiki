@@ -31,6 +31,7 @@ A quick look at the MediaWiki [MathJax Extension](http://www.mediawiki.org/wiki/
  * replace it by an auto numbered \tag{} and then replace all occurrences of 
  * \eqref{} by the correct formula number. Existing \tag{} commands are also 
  * registered such that they can be referenced using \eqref{}.
+ */
 ```
 
 So you would need to modify the MathJax extension to disable this if you want MathJax to handle the labels and references.  MathJax is properly handling the TeX that it receives, but that TeX has been modified from what you typed by the MediaWiki MathJax extension.
