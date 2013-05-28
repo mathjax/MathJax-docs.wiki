@@ -14,19 +14,21 @@ I now have the equations in about half of the pages of Chapters I & II of <http:
 
 I'd recommend
 
-	\left\{
-	\begin{array}{l}
-	{d^2x \over dt^2}
-	     + ( {{A+B} \over r^2} + {C \over r''^2} ) x
-	     + C ( {1 \over r'^2} - {1 \over r''^2} ) x' = 0,\\
-	{d^2y \over dt^2}
-	     + ( {{A+B} \over r^2} + {C \over r''^2} ) y
-	     + C ( {1 \over r'^2} - {1 \over r''^2} ) y' = 0,\\
-	{d^2z \over dt^2}
-	     + ( {{A+B} \over r^2} + {C \over r''^2} ) z
-	     + C ( {1 \over r'^2} - {1 \over r''^2} ) z' = 0;
-	\end{array}
-	\right.
+``` latex
+\left\{
+\begin{array}{l}
+{d^2x \over dt^2}
+     + ( {{A+B} \over r^2} + {C \over r''^2} ) x
+     + C ( {1 \over r'^2} - {1 \over r''^2} ) x' = 0,\\
+{d^2y \over dt^2}
+     + ( {{A+B} \over r^2} + {C \over r''^2} ) y
+     + C ( {1 \over r'^2} - {1 \over r''^2} ) y' = 0,\\
+{d^2z \over dt^2}
+     + ( {{A+B} \over r^2} + {C \over r''^2} ) z
+     + C ( {1 \over r'^2} - {1 \over r''^2} ) z' = 0;
+\end{array}
+\right.
+```
 
 for your example from one-page.html
 
