@@ -5,7 +5,7 @@ nothing seems to help. The website in question is www.mathhelpboards.com
 and we are using Mathjax from the CDN server. This is all the header
 code related to Mathjax on our site.
 
-```
+``` html
 <script type="text/x-mathjax-config">
   MathJax.Hub.Config({
     tex2jax: {
