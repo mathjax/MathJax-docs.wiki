@@ -20,7 +20,7 @@ function removeTypeset() {
   var HTML = MathJax.HTML, jax = MathJax.Hub.getAllJax();
   for (var i = 0, m = jax.length; i < m; i++) {
     var script = jax[i].SourceElement(), tex = jax[i].originalText;
-    if (script.type.match(/display/)) {tex = "\\["+tex+"\\]"} else {tex = "\\("+tex+"\\)"}
+    if (script.type.match(/display/)) {tex = "\\\\["+tex+"\\\\]"} else {tex = "\\\\("+tex+"\\\\)"}
     jax[i].Remove();
     var preview = script.previousSibling;
     if (preview && preview.className === "MathJax_Preview") {
