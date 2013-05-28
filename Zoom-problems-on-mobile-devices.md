@@ -33,12 +33,16 @@ I am able to reproduce the issue.  MathJax's "double-tap-and-hold" is implemente
 
 I will check into it further and see about a work-around.  For now, you can disable the double-tap checking by using
 
-	<script type="text/x-mathjax-config">
-	MathJax.Hub.Register.StartupHook("MathEvents Ready",function () {
-	  MathJax.Extension.MathEvents.Touch.delay = -1;
-	});
-	</script>
+```
+<script type="text/x-mathjax-config">
+MathJax.Hub.Register.StartupHook("MathEvents Ready",function () {
+  MathJax.Extension.MathEvents.Touch.delay = -1;
+});
+</script>
+```
 
 This is prevent MathJax from trapping the double-taps and should make pinching work properly again.
 
 Davide
+
+**NOTE**: This has been fixed as of MathJax v2.1
