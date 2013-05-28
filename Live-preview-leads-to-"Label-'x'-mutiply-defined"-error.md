@@ -76,29 +76,33 @@ This is how I am doing the update when the button is pressed. Note
 that previewArea.innerHTML is being completely overwritten before the 
 following code executes. 
 
-    if (firstUpdate) { // firstUpdate is initialized to 'true' 
-        MathJax.Hub.Queue(['Typeset', MathJax.Hub, previewArea]); 
-        firstUpdate = false; 
-    } else { 
-        MathJax.Hub.Queue( 
-            ['resetEquationNumbers', MathJax.InputJax.TeX], 
-            ['Reprocess', MathJax.Hub, previewArea], 
-            ['PreProcess', MathJax.Hub, previewArea] 
-        ); 
-    } 
+``` javascript
+if (firstUpdate) { // firstUpdate is initialized to 'true' 
+    MathJax.Hub.Queue(['Typeset', MathJax.Hub, previewArea]); 
+    firstUpdate = false; 
+} else { 
+    MathJax.Hub.Queue( 
+      ['resetEquationNumbers', MathJax.InputJax.TeX], 
+      ['Reprocess', MathJax.Hub, previewArea], 
+      ['PreProcess', MathJax.Hub, previewArea] 
+    ); 
+} 
+```
 
 I am able to fix this by replacing calls to MathJax.Hub.Reprocess and 
 MathJax.Hub.PreProcess with MathJax.Hub.Typeset as follows: 
 
-    if (firstUpdate) { 
-        MathJax.Hub.Queue(['Typeset', MathJax.Hub, previewArea]); 
-        firstUpdate = false; 
-    } else { 
-        MathJax.Hub.Queue( 
-            ['resetEquationNumbers', MathJax.InputJax.TeX], 
-            ['Typeset', MathJax.Hub, previewArea] 
-        ); 
-    } 
+``` javascript
+if (firstUpdate) { 
+  MathJax.Hub.Queue(['Typeset', MathJax.Hub, previewArea]); 
+  firstUpdate = false; 
+} else { 
+  MathJax.Hub.Queue( 
+    ['resetEquationNumbers', MathJax.InputJax.TeX], 
+    ['Typeset', MathJax.Hub, previewArea] 
+  ); 
+} 
+```
 
 Here is the demo URL for my fix: http://jsfiddle.net/TXUMz/ 
 
