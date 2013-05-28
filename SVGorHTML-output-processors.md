@@ -26,14 +26,16 @@ Before version 2.0 when there were just two input and two output jax, the number
 
 In any case, here is some configuration that will do the switch for you:
 
-        <script type="text/x-mathjax-config">
-        if (MathJax.Hub.Browser.isMSIE && (document.documentMode||0) < 9) {
-          MathJax.Hub.Register.StartupHook("End Config",function () {
-            var settings = MathJax.Hub.config.menuSettings;
-            if (!settings.renderer) {settings.renderer = "HTML-CSS"}
-          });
-        }
-        </script>
+``` html
+<script type="text/x-mathjax-config">
+if (MathJax.Hub.Browser.isMSIE && (document.documentMode||0) < 9) {
+  MathJax.Hub.Register.StartupHook("End Config",function () {
+    var settings = MathJax.Hub.config.menuSettings;
+    if (!settings.renderer) {settings.renderer = "HTML-CSS"}
+  });
+}
+</script>
+```
 
 This will select HTML-CSS for IE when not in IE9 standards mode (or above), and when the user hasn't selected some other renderer by hand.  I think that is what you are after.
 
@@ -61,21 +63,23 @@ Javascript doesn't have direct access to the OS version number, but it is often 
 
 Here is a navigator.appVersion test that probably will work for you:
 
-        <script type="text/x-mathjax-config">
-        (function () {
-          var HUB = MathJax.Hub, noSVG = false;
-          if (HUB.Browser.isMSIE && (document.documentMode||0) < 9) {noSVG = true}
-          if (HUB.Browser.isSafari) {
-            var match = navigator.appVersion.match(/ Android ((\d+\.)+)/);
-            if (match && match[1].split(/\./)[0] < "3") {noSVG = true}
-          }
-          if (noSVG) {
-            HUB.Register.StartupHook("End Config",function () {
-              var settings = HUB.config.menuSettings;
-              if (!settings.renderer) {settings.renderer = "HTML-CSS"}
-            });
-          }
-        })();
-        </script>
+``` html
+<script type="text/x-mathjax-config">
+(function () {
+  var HUB = MathJax.Hub, noSVG = false;
+  if (HUB.Browser.isMSIE && (document.documentMode||0) < 9) {noSVG = true}
+  if (HUB.Browser.isSafari) {
+    var match = navigator.appVersion.match(/ Android ((\d+\.)+)/);
+    if (match && match[1].split(/\./)[0] < "3") {noSVG = true}
+  }
+  if (noSVG) {
+    HUB.Register.StartupHook("End Config",function () {
+      var settings = HUB.config.menuSettings;
+      if (!settings.renderer) {settings.renderer = "HTML-CSS"}
+    });
+  }
+})();
+</script>
+```
 
 I don't have an Android 3.0 device to test this on, but it does cause my Android 2.3 browser to switch to HTML-CSS output, but Firefox still uses SVG.
