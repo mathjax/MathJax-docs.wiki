@@ -60,52 +60,60 @@ Tom has already mentioned most of the important points.  MathJax needs a conside
 
 It is possible to specify a font for an individual character via
 
-	\style{font-family:Arial}{x} + \style{font-family:Arial}{1}
+``` latex
+\style{font-family:Arial}{x} + \style{font-family:Arial}{1}
+```
 
 but this is pretty verbose, and although you can make a macro to help, it has an important problem:  MathJax doesn't know the size of the characters in the font, and so won't be able to place accents, superscripts and other layout properly for the letters in this font.  It simply assumes a default height and depth (it can determine the width) of .8em and .2em (which should cover most characters, but is too large for many).  Although it would be possible to have MathJax make better guesses for things like alphabetic letters, that is really the reason that MathJax has detailed information about the fonts it uses.
 
 I suspected you were really only worried about the letters and numbers (not all the other mathematical characters), which you confirmed below.  In that case, there is some hope.  MathJax does have a web-based sans-serif font, so if you just want sans-serif but it doesn't have to be Arial, then MathJax can accommodate that.  For example
 
-	{\sf x + 1}
+``` latex
+{\sf x + 1}
+```
 
 will typeset the x and 1 in the sans-serif (non-italic) font.  This is probably sufficient to do what you want, but there are some things this won't affect, like `\sin` and `\lim` and other such macros that are defined to use the roman font.  If you don't care about those, then
 
-	<script type="text/x-mathjax-config">
-	MathJax.Hub.Register.StartupHook("TeX Jax Ready",function () {
-	  var TEX = MathJax.InputJax.TeX;
-	  var PREFILTER = TEX.prefilterMath;
-	  TEX.Augment({
-	    prefilterMath: function (math,displaymode,script) {
-	      return PREFILTER.call(TEX,"\\sf{"+math+"}",displaymode,script);
-	    }
-	  });
-	});
-	</script>
+``` html
+<script type="text/x-mathjax-config">
+MathJax.Hub.Register.StartupHook("TeX Jax Ready",function () {
+  var TEX = MathJax.InputJax.TeX;
+  var PREFILTER = TEX.prefilterMath;
+  TEX.Augment({
+    prefilterMath: function (math,displaymode,script) {
+      return PREFILTER.call(TEX,"\\\\sf{"+math+"}",displaymode,script);
+    }
+  });
+});
+</script>
+```
 
 placed before the script that loads `MathJax.js` would insert `\sf{...}` around every TeX expression.  Note, however, that this will not use italics as it should be for the mathematics, and it only works if your input is in TeX; if you are using MathML this won't help.
 
 There is another approach that could be used to solve these two problems.  Instead of attacking the problem from the input side, you could try to accomplish it from the output side.  For example, you could tell the HTML-CSS output jax to use the MathJax sans-serif font, when possible, in place of its seriffed font.  The following accomplishes that:
 
-	<script type="text/x-mathjax-config">
-	MathJax.Hub.Config({
-	  "HTML-CSS": {availableFonts: ["TeX"]},
-          MMLorHTML: {prefer: "HTML"}
-	});
-	MathJax.Hub.Register.StartupHook("HTML-CSS Jax Ready",function () {
-	  var VARIANT = MathJax.OutputJax["HTML-CSS"].FONTDATA.VARIANT;
-	  VARIANT["normal"].fonts.unshift("MathJax_SansSerif");
-	  VARIANT["bold"].fonts.unshift("MathJax_SansSerif-bold");
-	  VARIANT["italic"].fonts.unshift("MathJax_SansSerif-italic");
-	  VARIANT["-tex-mathit"].fonts.unshift("MathJax_SansSerif-italic");
-	});
-	MathJax.Hub.Register.StartupHook("SVG Jax Ready",function () {
-	  var VARIANT = MathJax.OutputJax.SVG.FONTDATA.VARIANT;
-	  VARIANT["normal"].fonts.unshift("MathJax_SansSerif");
-	  VARIANT["bold"].fonts.unshift("MathJax_SansSerif-bold");
-	  VARIANT["italic"].fonts.unshift("MathJax_SansSerif-italic");
-	  VARIANT["-tex-mathit"].fonts.unshift("MathJax_SansSerif-italic");
-	});
-	</script>
+``` html
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  "HTML-CSS": {availableFonts: ["TeX"]},
+         MMLorHTML: {prefer: "HTML"}
+});
+MathJax.Hub.Register.StartupHook("HTML-CSS Jax Ready",function () {
+  var VARIANT = MathJax.OutputJax["HTML-CSS"].FONTDATA.VARIANT;
+  VARIANT["normal"].fonts.unshift("MathJax_SansSerif");
+  VARIANT["bold"].fonts.unshift("MathJax_SansSerif-bold");
+  VARIANT["italic"].fonts.unshift("MathJax_SansSerif-italic");
+  VARIANT["-tex-mathit"].fonts.unshift("MathJax_SansSerif-italic");
+});
+MathJax.Hub.Register.StartupHook("SVG Jax Ready",function () {
+  var VARIANT = MathJax.OutputJax.SVG.FONTDATA.VARIANT;
+  VARIANT["normal"].fonts.unshift("MathJax_SansSerif");
+  VARIANT["bold"].fonts.unshift("MathJax_SansSerif-bold");
+  VARIANT["italic"].fonts.unshift("MathJax_SansSerif-italic");
+  VARIANT["-tex-mathit"].fonts.unshift("MathJax_SansSerif-italic");
+});
+</script>
+```
 
 placed before the script that loads `MathJax.js` would tell the HTML-CSS (and the SVG) output jax to use the appropriate sans-serif fonts as the first choices for the normal, bold, and italic mathvariants, effectively making variables be italic sans-serif and numbers being upright sans-serif.  This affects all letters, even those in `\lim`, `\sin`, etc., so that solves both issues from above.  The changes above are only for the web-based TeX fonts, so this won't work if the STIX fonts are used, which is why we set the `availableFonts` to include only the TeX fonts.  (It would be possible to set up the data for the STIX fonts as well, but it is harder, since STIX doesn't include a separate sans-serif font but rather uses the math alphabetic characters in Unicode plane 1.  To get this to work you would have to set up a remapping of the letters and numbers to the sans-serif math alphabet, which is more complicated.)
 
@@ -138,17 +146,20 @@ What do you think, is this a viable solution?
 
 You should not edit the config file directly.  That will make it harder to upgrade in the future.  Rather, you should use in-line configuration to adjust the parameters:
 
-        <script type="text/x-mathjax-config">
-        MathJax.Hub.Config({
-          "HTML-CSS": {
-            availableFonts: [],
-            preferredFonts: "TeX",
-            webFont:"",
-            imageFont:"",
-            undefinedFamily:"'Arial Unicode MS',serif"
-          }
-        });
-        </script>
+``` html
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  "HTML-CSS": {
+    availableFonts: [],
+    preferredFonts: "TeX",
+    webFont:"",
+    imageFont:"",
+    undefinedFamily:"'Arial Unicode MS',serif"
+  }
+});
+</script>
+```
+
 Put this *before* the script that loads MathJax.
 
 What you have done here is disable all of MathJax's fonts and forced everything to be undefined.  That means you will get no stretchy characters, square roots probably won't work properly, and all the letters will be considered to be .8em tall and .2em deep, so superscripts and subscripts are likely to be misplaced.  So while MathJax will render the math as best it can under these conditions, the results will not be very pleasing.  It will also be less efficient, since MathJax will try to measure every character (since it doesn't have any data about the font in use).  It also means that you are relying on the user having the Arial Unicode MS font (otherwise it falls back on the default serif font -- don't you want the sans-serif font instead?).
