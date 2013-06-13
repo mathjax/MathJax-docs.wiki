@@ -5,12 +5,12 @@ This page collects pages with code samples.
 
 Rough drafts are simply copied over from the user group, stackoverflow etc.
 
-* [[a page name]]
+* [[Arc Circle Syntax]]
 * [[another page name]]
 
 ## fine drafts
 
 are reduced and documented examples.
 
-* [[a clean page name]]
+* [[macro: Arc symbol under, over]]
 * [[another cleaner page name]]
