@@ -4,6 +4,8 @@ Use this page to collect proposals and drafts for new pages to be added to docs.
 ## Proposals
 
 * Moving documentation-like content from mathjax.org to docs.mathjax.org
+     * The FAQ
+     * The epub3 reader overview
 * Plugin overview (Plugins for e.g. CMSs to add MathJax)
 
 ## Drafts
