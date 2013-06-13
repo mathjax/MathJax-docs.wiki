@@ -1,4 +1,4 @@
-*From [[Arc Circle Syntax]].*
+> From [[Arc Circle Syntax]].
 
 A macro to create an arc over or under content (using parenthesis for lack of alternatives).
 
