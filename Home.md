@@ -52,7 +52,7 @@ Please remove pages that you've linked to on a top-level category page.
 -   **[JavaScript MathJax\_Blank font error](/mathjax/mathjax-docs/wiki/JavaScript-MathJax_Blank-font-error)**
 -   **[jQuery and wordpress plugins giving instant preview of LaTeX as
     you type it in text areas](/mathjax/mathjax-docs/wiki/jQuery-and-wordpress-plugins-giving-instant-preview-of-LaTeX-as-you-type-it-in-text-areas)**
--   **[jQuery load() and MathJax](/mathjax/mathjax-docs/wiki/jQuery-load()-and-MathJax)**
+-   **<a href="https://github.com/mathjax/mathjax-docs/wiki/jQuery-load()-and-MathJax">jQuery load() and MathJax</a>**
 -   **[Labelled equations are not rendered when re
     typeset](/mathjax/mathjax-docs/wiki/Labelled-equations-are-not-rendered-when-re-typeset)**
 -   **[LaTeX Tabular environment](/mathjax/mathjax-docs/wiki/LaTeX-Tabular-environment)**
