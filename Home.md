@@ -17,7 +17,7 @@ Please remove pages that you've linked to on a top-level category page.
 -   **[Accessing the generated MathML of a formula programmatically
     through javascript](/mathjax/mathjax-docs/wiki/Accessing-the-generated-MathML-of-a-formula-programmatically-through-javascript)**
 -   **[Align equations at equal sign](/mathjax/mathjax-docs/wiki/Align-equations-at-equal-sign)**
--   **[Anything to keep in mind for non Western (i.e. Asian) characters](/mathjax/mathjax-docs/wiki/Anything-to-keep-in-mind-for-non-Western-\(i.e.-Asian\)-characters)**
+-   **<a href="https://github.com/mathjax/mathjax-docs/wiki/Anything-to-keep-in-mind-for-non-Western-(i.e.-Asian)-characters">Anything to keep in mind for non Western (i.e. Asian) characters</a>**
 -   **[Arc Circle Syntax](/mathjax/mathjax-docs/wiki/Arc-Circle-Syntax)**
 -   **[Beveled fraction like sfrac, nicefrac bfrac](/mathjax/mathjax-docs/wiki/Beveled-fraction-like-sfrac,-nicefrac-bfrac)**
 -   **[Building unicode symbols from available symbols](/mathjax/mathjax-docs/wiki/Building-unicode-symbols-from-available-symbols)**
