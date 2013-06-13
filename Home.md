@@ -42,7 +42,7 @@ Please remove pages that you've linked to on a top-level category page.
 -   **[Hide render statusbar](/mathjax/mathjax-docs/wiki/Hide-render-statusbar)**
 -   **[Hiding content until typesetting is complete](/mathjax/mathjax-docs/wiki/Hiding-content-until-typesetting-is-complete)**
 -   **[Hooking in to the typesetting percent complete number](/mathjax/mathjax-docs/wiki/Hooking-in-to-the-typesetting-percent-complete-number)**
--   <a href="https://github.com/mathjax/mathjax-docs/wiki/How-to-create-new-LaTeX-(box)-environment">How to create new LaTeX (box) environment</a>**
+-   **<a href="https://github.com/mathjax/mathjax-docs/wiki/How-to-create-new-LaTeX-(box)-environment">How to create new LaTeX (box) environment</a>**
 -   **[How to prevent rendering: use tex2jax\_ignore](/mathjax/mathjax-docs/wiki/How-to-prevent-rendering:-use-tex2jax_ignore)**
 -   **[How to style all links created by \\eqref command](/mathjax/mathjax-docs/wiki/How-to-style-all-links-created-by-%5Ceqref-command)**
 -   **[HTML 5 Presentation slides with MathJax](/mathjax/mathjax-docs/wiki/HTML-5-Presentation-slides-with-MathJax)**
@@ -53,8 +53,7 @@ Please remove pages that you've linked to on a top-level category page.
 -   **[jQuery and wordpress plugins giving instant preview of LaTeX as
     you type it in text areas](/mathjax/mathjax-docs/wiki/jQuery-and-wordpress-plugins-giving-instant-preview-of-LaTeX-as-you-type-it-in-text-areas)**
 -   **<a href="https://github.com/mathjax/mathjax-docs/wiki/jQuery-load()-and-MathJax">jQuery load() and MathJax</a>**
--   **[Labelled equations are not rendered when re
-    typeset](/mathjax/mathjax-docs/wiki/Labelled-equations-are-not-rendered-when-re-typeset)**
+-   **[Labelled equations are not rendered when re-typeset](/mathjax/mathjax-docs/wiki/Labelled-equations-are-not-rendered-when-re-typeset)**
 -   **[LaTeX Tabular environment](/mathjax/mathjax-docs/wiki/LaTeX-Tabular-environment)**
 -   **[Line Breaking problems](/mathjax/mathjax-docs/wiki/Line-Breaking-problems)**
 -   **[Live preview leads to "Label 'x' mutiply defined" error](/mathjax/mathjax-docs/wiki/Live-preview-leads-to-%22Label-'x'-mutiply-defined%22-error)**
@@ -63,8 +62,7 @@ Please remove pages that you've linked to on a top-level category page.
 -   **[MathJax and form input](/mathjax/mathjax-docs/wiki/MathJax-and-form-input)**
 -   **[MathJax and MediaWiki](/mathjax/mathjax-docs/wiki/MathJax-and-MediaWiki)**
 -   **[MathJax CSS classes etc](/mathjax/mathjax-docs/wiki/MathJax-CSS-classes-etc)**
--   **[MathJax equation numbering vs MediaWiki MathJax extension
-    equation numbering](/mathjax/mathjax-docs/wiki/MathJax-equation-numbering-vs-MediaWiki-MathJax-extension-equation-numbering)**
+-   **[MathJax equation numbering vs MediaWiki MathJax extension equation numbering](/mathjax/mathjax-docs/wiki/MathJax-equation-numbering-vs-MediaWiki-MathJax-extension-equation-numbering)**
 -   **[MathJax in almost all blogging platforms](/mathjax/mathjax-docs/wiki/MathJax-in-almost-all-blogging-platforms)**
 -   **[MathJax in TikiWiki](/mathjax/mathjax-docs/wiki/MathJax-in-TikiWiki)**
 -   **[MathJax on MoinMoin wiki](/mathjax/mathjax-docs/wiki/MathJax-on-MoinMoin-wiki)**
@@ -76,7 +74,7 @@ Please remove pages that you've linked to on a top-level category page.
 -   **[Mixing input formats](/mathjax/mathjax-docs/wiki/Mixing-input-formats)**
 -   **[More live preview examples](/mathjax/mathjax-docs/wiki/More-live-preview-examples)**
 -   **[Multiline equation group](/mathjax/mathjax-docs/wiki/Multiline-equation-group)**
--   **[Non italic (upright) greek letters](/mathjax/mathjax-docs/wiki/Non-italic-(upright)-greek-letters)**
+-   **<a href="https://github.com/mathjax/mathjax-docs/wiki/Non-italic-(upright)-greek-letters">Non italic (upright) greek letters</a>**
 -   **[Obtaining the original TeX from a rendered page](/mathjax/mathjax-docs/wiki/Obtaining-the-original-TeX-from-a-rendered-page)**
 -   **[old LFAQ less frequently asked questions](/mathjax/mathjax-docs/wiki/old-LFAQ-less-frequently-asked-questions)**
 -   **[Overloading "Show Source" as overlay etc](/mathjax/mathjax-docs/wiki/Overloading-%22Show-Source%22-as-overlay-etc)**
@@ -87,7 +85,7 @@ Please remove pages that you've linked to on a top-level category page.
 -   **[Seeing PNG fonts, how it relates to browser security policies and
     what's changed in 2.0](/mathjax/mathjax-docs/wiki/Seeing-PNG-fonts,-how-it-relates-to-browser-security-policies-and-what's-changed-in-2.0)**
 -   **[Server side SVG or MathML command line  tool](/mathjax/mathjax-docs/wiki/Server-side-SVG-or-MathML-command-line-tool)**
--   **[Size of root() in asciimath and sans serif](/mathjax/mathjax-docs/wiki/Size-of-root()-in-asciimath-and-sans-serif)**
+-   **<a href="https://github.com/mathjax/mathjax-docs/wiki/Size-of-root()-in-asciimath-and-sans-serif">Size of root() in asciimath and sans serif</a>**
 -   **[Small caps \\textsc in MathJaxx](/mathjax/mathjax-docs/wiki/Small-caps-%5Ctextsc-in-MathJaxx)**
 -   **[SVGorHTML output processors](/mathjax/mathjax-docs/wiki/SVGorHTML-output-processors)**
 -   **[TeX and Colors](/mathjax/mathjax-docs/wiki/TeX-and-Colors)**
