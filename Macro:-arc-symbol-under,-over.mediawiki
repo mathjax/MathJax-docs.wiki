@@ -22,4 +22,4 @@ If you don't have access to a configuration file (e.g., on stackexchange), you c
 
 ```
 \overset{\mmlToken{mo}{&#x23DC;}}{XYZ}
-````
+```
