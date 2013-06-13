@@ -42,7 +42,7 @@ Please remove pages that you've linked to on a top-level category page.
 -   **[Hide render statusbar](/mathjax/mathjax-docs/wiki/Hide-render-statusbar)**
 -   **[Hiding content until typesetting is complete](/mathjax/mathjax-docs/wiki/Hiding-content-until-typesetting-is-complete)**
 -   **[Hooking in to the typesetting percent complete number](/mathjax/mathjax-docs/wiki/Hooking-in-to-the-typesetting-percent-complete-number)**
--   **[How to create new LaTeX (box) environment](/mathjax/mathjax-docs/wiki/How-to-create-new-LaTeX-(box)-environment)**
+-   <a href="https://github.com/mathjax/mathjax-docs/wiki/How-to-create-new-LaTeX-(box)-environment">How to create new LaTeX (box) environment</a>**
 -   **[How to prevent rendering: use tex2jax\_ignore](/mathjax/mathjax-docs/wiki/How-to-prevent-rendering:-use-tex2jax_ignore)**
 -   **[How to style all links created by \\eqref command](/mathjax/mathjax-docs/wiki/How-to-style-all-links-created-by-%5Ceqref-command)**
 -   **[HTML 5 Presentation slides with MathJax](/mathjax/mathjax-docs/wiki/HTML-5-Presentation-slides-with-MathJax)**
