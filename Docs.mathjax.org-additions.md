@@ -8,5 +8,5 @@ Use this page to collect proposals and drafts for new pages to be added to docs.
 
 ## Drafts
 
-* [[Font FAQ]]
+* [[CDN FAQ]]
 * [[epub3 reader overview]]
