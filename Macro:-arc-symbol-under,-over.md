@@ -25,7 +25,7 @@ Then `$\overparen{XYZ}, \underparen{XYZ}$` will provide the desired effect.
 
 If you don't have access to a configuration file (on sites like stackexchange), you can use the following (possibly as part of a `\newcommand`).
 
-```
+``` latex
 \overset{\mmlToken{mo}{&#x23DC;}}{XYZ}
 \underset{\mmlToken{mo}{&#x23DD;}}{XYZ}
 ```
