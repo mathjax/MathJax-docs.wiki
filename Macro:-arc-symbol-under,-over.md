@@ -19,7 +19,7 @@ A macro to create an arc over or under content (using parenthesis for lack of al
 </script>
 ```
 
-Then `$\overparen{XYZ}, \underparen{XYZ}$ will provide the desired effect.
+Then `$\overparen{XYZ}, \underparen{XYZ}$` will provide the desired effect.
 
 ## Outside of a configuration file
 
