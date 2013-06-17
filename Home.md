@@ -4,7 +4,7 @@ The MathJax docs-wiki has been created for the MathJax community at large and ca
 
 For any questions and discussion about the docs-wiki, please discuss them on the [MathJax User Group](groups.google.com/forum/#!forum/mathjax-users) or use the [docs-wiki issue tracker](https://github.com/mathjax/mathjax-docs/issues).
 
-If you're new and just want to help, then start by [[Categorizing pages]] listed as uncategorized below.
+If you're new and just want to help, then start by [[How-to: Categorizing pages]] listed as uncategorized below.
 
 ## Top level categories
 
