@@ -1,6 +1,10 @@
-Welcome to the mathjax-docs wiki!
+## Welcome to the MathJax docs-wiki! 
 
-There has been a discussion on the MathJax User Group about making an openly editable place for documentation-like content (code snippets etc). Maybe this wiki is a good place?
+The MathJax docs-wiki has been created for the MathJax community at large and can be edited by anyone with a github account. The [MathJax Team](https://github.com/mathjax?tab=members) will server as informal moderators and has pre-populated the wiki to make it easier to contribute right away.
+
+If you're new and just want to help, then start by categorizing pages listed as uncategorized below.
+
+For any questions and discussion about the docs-wiki, please discuss them on the [MathJax User Group](groups.google.com/forum/#!forum/mathjax-users) or use the [docs-wiki issue tracker](https://github.com/mathjax/mathjax-docs/issues).
 
 ## Top level categories
 
