@@ -16,6 +16,7 @@ If you're new and just want to help, then start by [[Wiki How-to: Categorizing p
 
 Please remove pages that you've linked to on a top-level category page.
 
+-   **[Multi line equations with center alignment of terms]**
 -   **['Can't make callback from given data' error if resetEquationNumbers is called when no math is typeset](/mathjax/mathjax-docs/wiki/'Can't-make-callback-from-given-data'-error-if-resetEquationNumbers-is-called-when-no-math-is-typeset)**
 -   **[A line through a column in MathML](/mathjax/mathjax-docs/wiki/A-line-through-a-column-in-MathML)**
 -   **[Accessing the generated MathML of a formula programmatically
