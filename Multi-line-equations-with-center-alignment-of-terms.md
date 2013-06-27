@@ -108,3 +108,12 @@ I was suggesting either to use another LaTeX environment appropriate for column 
 With a similar technique but more complicated it is probably possible to modify the TeX input Jax to implement setlength{\arraycolsep}{0pt} so that all the arrays will use the specified value. You'll need to carefully read unpacked/jax/input/TeX/jax.js and unpacked/extensions/TeX/AMSmath.js. If you try that I'd recommend to write an extension and to share it on our contrib repository
 
 ---
+
+That's a fantastic solution, thank you Fred. 
+Works just right. I didn't think it was possible to do such a thing without modifying an existing mathjax javascript file and re-compiling mathjax. Goes to show how well designed the library is.
+I think it is beyond my abilities to create the setlength{\arraycolsep}{0pt} environment variable, but if you get time, I will definitely contribute $100 to the cause.
+Thanks very much for your help.
+Best regards,
+Keith
+ps: I've updated the jsfiddle example code for those who want to see Fred's solution in action:
+http://jsfiddle.net/keithphw/9EH8X/10/
