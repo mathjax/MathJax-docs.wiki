@@ -1,6 +1,3 @@
-Tutorial: Extension Authoring
-=============================
-
 MathJax is designed in a way that makes easy to write extensions. Examples can
 be found in the [MathJax third party extensions](https://github.com/mathjax/MathJax-third-party-extensions) repository (see also
 [leathrum/mathjax-ext-contrib](https://github.com/leathrum/mathjax-ext-contrib)). In the future, we plan to define a procedure to allow authors to publish
@@ -58,28 +55,34 @@ structure is rendered by the output modes (in green) located in
 `unpacked/extensions/` and can modify or extend the MathJax components.
 
 <div style="text-align: center;">
-<svg width="32em" height="8em">
-  <rect width="10em" height="2em" style="fill: none; stroke: blue;"></rect>
-  <text x=".5em" y="1em">TeX Input</text>
-  <rect y="2.5em" width="10em" height="2em" style="fill: none; stroke: blue;"></rect>
-  <text x=".5em" y="3.5em">MathML Input</text>
-  <rect y="5em" width="10em" height="2em" style="fill: none; stroke: blue;"></rect>
-  <text x=".5em" y="6em">ASCIIMath Input</text>
-  <line x1="10em" x2="11em" y1="1em" y2="3.5em" style="stroke: black"></line>
-  <line x1="10em" x2="11em" y1="3.5em" y2="3.5em" style="stroke: black"></line>
-  <line x1="10em" x2="11em" y1="6em" y2="3.5em" style="stroke: black"></line>
-  <rect x="11em" y="2.5em" width="10em" height="2em" style="fill: none; stroke: red;"></rect>
-  <text x="11.5em" y="3.5em">MathML Element</text>
-  <rect x="22em" width="10em" height="2em" style="fill: none; stroke: green;"></rect>
-  <text x="22.5em" y="1em">MathML Output</text>
-  <rect x="22em" y="2.5em" width="10em" height="2em" style="fill: none; stroke: green;"></rect>
-  <text x="22.5em" y="3.5em">HTML+CSS Output</text>
-  <rect x="22em" y="5em" width="10em" height="2em" style="fill: none; stroke: green;"></rect>
-  <text x="22.5em" y="6em">SVG Output</text>
-  <line x1="22em" x2="21em" y1="1em" y2="3.5em" style="stroke: black"></line>
-  <line x1="22em" x2="21em" y1="3.5em" y2="3.5em" style="stroke: black"></line>
-  <line x1="22em" x2="21em" y1="6em" y2="3.5em" style="stroke: black"></line>
-</svg>
+  <img src="data:image/svg+xml;base64,
+PD94bWwgdmVyc2lvbj0iMS4wIj8+CjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAv
+c3ZnIiB3aWR0aD0iMzJlbSIgaGVpZ2h0PSI4ZW0iPgogIDxyZWN0IHdpZHRoPSIxMGVtIiBoZWln
+aHQ9IjJlbSIgc3R5bGU9ImZpbGw6IG5vbmU7IHN0cm9rZTogYmx1ZTsiPjwvcmVjdD4KICA8dGV4
+dCB4PSIuNWVtIiB5PSIxZW0iPlRlWCBJbnB1dDwvdGV4dD4KICA8cmVjdCB5PSIyLjVlbSIgd2lk
+dGg9IjEwZW0iIGhlaWdodD0iMmVtIiBzdHlsZT0iZmlsbDogbm9uZTsgc3Ryb2tlOiBibHVlOyI+
+PC9yZWN0PgogIDx0ZXh0IHg9Ii41ZW0iIHk9IjMuNWVtIj5NYXRoTUwgSW5wdXQ8L3RleHQ+CiAg
+PHJlY3QgeT0iNWVtIiB3aWR0aD0iMTBlbSIgaGVpZ2h0PSIyZW0iIHN0eWxlPSJmaWxsOiBub25l
+OyBzdHJva2U6IGJsdWU7Ij48L3JlY3Q+CiAgPHRleHQgeD0iLjVlbSIgeT0iNmVtIj5BU0NJSU1h
+dGggSW5wdXQ8L3RleHQ+CiAgPGxpbmUgeDE9IjEwZW0iIHgyPSIxMWVtIiB5MT0iMWVtIiB5Mj0i
+My41ZW0iIHN0eWxlPSJzdHJva2U6IGJsYWNrIj48L2xpbmU+CiAgPGxpbmUgeDE9IjEwZW0iIHgy
+PSIxMWVtIiB5MT0iMy41ZW0iIHkyPSIzLjVlbSIgc3R5bGU9InN0cm9rZTogYmxhY2siPjwvbGlu
+ZT4KICA8bGluZSB4MT0iMTBlbSIgeDI9IjExZW0iIHkxPSI2ZW0iIHkyPSIzLjVlbSIgc3R5bGU9
+InN0cm9rZTogYmxhY2siPjwvbGluZT4KICA8cmVjdCB4PSIxMWVtIiB5PSIyLjVlbSIgd2lkdGg9
+IjEwZW0iIGhlaWdodD0iMmVtIiBzdHlsZT0iZmlsbDogbm9uZTsgc3Ryb2tlOiByZWQ7Ij48L3Jl
+Y3Q+CiAgPHRleHQgeD0iMTEuNWVtIiB5PSIzLjVlbSI+TWF0aE1MIEVsZW1lbnQ8L3RleHQ+CiAg
+PHJlY3QgeD0iMjJlbSIgd2lkdGg9IjEwZW0iIGhlaWdodD0iMmVtIiBzdHlsZT0iZmlsbDogbm9u
+ZTsgc3Ryb2tlOiBncmVlbjsiPjwvcmVjdD4KICA8dGV4dCB4PSIyMi41ZW0iIHk9IjFlbSI+TWF0
+aE1MIE91dHB1dDwvdGV4dD4KICA8cmVjdCB4PSIyMmVtIiB5PSIyLjVlbSIgd2lkdGg9IjEwZW0i
+IGhlaWdodD0iMmVtIiBzdHlsZT0iZmlsbDogbm9uZTsgc3Ryb2tlOiBncmVlbjsiPjwvcmVjdD4K
+ICA8dGV4dCB4PSIyMi41ZW0iIHk9IjMuNWVtIj5IVE1MK0NTUyBPdXRwdXQ8L3RleHQ+CiAgPHJl
+Y3QgeD0iMjJlbSIgeT0iNWVtIiB3aWR0aD0iMTBlbSIgaGVpZ2h0PSIyZW0iIHN0eWxlPSJmaWxs
+OiBub25lOyBzdHJva2U6IGdyZWVuOyI+PC9yZWN0PgogIDx0ZXh0IHg9IjIyLjVlbSIgeT0iNmVt
+Ij5TVkcgT3V0cHV0PC90ZXh0PgogIDxsaW5lIHgxPSIyMmVtIiB4Mj0iMjFlbSIgeTE9IjFlbSIg
+eTI9IjMuNWVtIiBzdHlsZT0ic3Ryb2tlOiBibGFjayI+PC9saW5lPgogIDxsaW5lIHgxPSIyMmVt
+IiB4Mj0iMjFlbSIgeTE9IjMuNWVtIiB5Mj0iMy41ZW0iIHN0eWxlPSJzdHJva2U6IGJsYWNrIj48
+L2xpbmU+CiAgPGxpbmUgeDE9IjIyZW0iIHgyPSIyMWVtIiB5MT0iNmVtIiB5Mj0iMy41ZW0iIHN0
+eWxlPSJzdHJva2U6IGJsYWNrIj48L2xpbmU+Cjwvc3ZnPgoK" alt="MathJax components"/>
 </div>
 
 One feature of MathJax is that other Javascript files are loaded only when they
@@ -363,7 +366,7 @@ how this extension is working.
       MathJax.Hub.Config({ TeX: { extensions: ["mfracBevelled.js"] }});
     </script>
     ...
-
+    
     \[ \frac a b \]
     \[ \frac {\frac a b}{\frac c d} \]
     \[ \bfrac a b \]
@@ -372,6 +375,6 @@ how this extension is working.
     \[ \bfrac[auto] a b \]
     \[ \frac {\bfrac[auto] a b}{\bfrac[false] a b} \]
     \[ \bfrac {\frac a b}{\bfrac[auto] a b} \]
-
+    
     ...
 
