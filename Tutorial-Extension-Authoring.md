@@ -55,7 +55,7 @@ structure is rendered by the output modes (in green) located in
 `unpacked/extensions/` and can modify or extend the MathJax components.
 
 <div style="text-align: center;">
-  <img src="https://raw.github.com/wiki/mathjax/MathJax-docs/images/components.svg" alt="MathJax components"/>
+  <img src="https://rawgithub.com/wiki/mathjax/MathJax-docs/images/components.svg" alt="MathJax components"/>
 </div>
 
 One feature of MathJax is that other Javascript files are loaded only when they
