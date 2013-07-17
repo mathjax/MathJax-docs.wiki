@@ -112,6 +112,4 @@ We started at **~22MB**.
 * Trimming I: **~17.5MB**
 * Trimming II: **~5.3MB**  
 * Trimming III: **~3.2MB**
-* Trimming IV: **~1.7MB** (1 Input + 1 Output)
-
-If you compress this, you'll end up with **600-650KB**.
+* Trimming IV: **~1.7MB** (1 Input + 1 Output) and if you compress it **600-650KB**.
