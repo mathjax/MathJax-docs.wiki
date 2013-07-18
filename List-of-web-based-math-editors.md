@@ -1,6 +1,4 @@
-## Wysiwyg equation editors
-
-Since not all of these use MathJax, it's not clear where to put them. It's a resource worth building.
+Since not all of these use MathJax, it's not clear where to put them. But it's a resource worth building.
 
 ### open source.
 * [wysiwhat](http://wysiwhat.github.com/Aloha-Editor/) open source, Aloha-plugin, not quite wysiwyg.
