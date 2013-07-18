@@ -1,7 +1,7 @@
 Since not all of these use MathJax, it's not clear where to put them. But it's a resource worth building.
 
 ### open source.
-* [wysiwhat](http://wysiwhat.github.com/Aloha-Editor/) open source, Aloha-plugin, not quite wysiwyg.
+* [wysiwhat](http://wysiwhat.github.com/Aloha-Editor/) open source, Aloha-plugin, not quite wysiwyg, supported by OERpub, ConneXions and others.
 * ([MathEditor](http://ubermeatshield.github.com/MathEditor/), currently removed, might become open source again)
 
 
