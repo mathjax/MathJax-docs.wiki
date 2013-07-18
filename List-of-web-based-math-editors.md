@@ -9,12 +9,12 @@ Since not all of these use MathJax, it's not clear where to put them. It's a res
 
 ### commercial
 
-* [MathFlow](http://www.dessci.com/en/products/mathflow/) MathML only, Java
-* [Wiris](http://www.wiris.net/) both MathML and TeX, also image output
-* [sharemath.com](http://sharemath.com) both MathML and TeX, Flash
-* [hostmath](http://hostmath.com) unclear if available as plugin
-* [mathicando.com](http://www.mathicando.com/) MathML only, unclear if available as plugin
 * [formulasheet.com](http://formulasheet.com) unclear if available as plugin
+* [hostmath](http://hostmath.com) unclear if available as plugin
+* [MathFlow](http://www.dessci.com/en/products/mathflow/) MathML only, Java
+* [mathicando.com](http://www.mathicando.com/) MathML only, unclear if available as plugin
+* [sharemath.com](http://sharemath.com) both MathML and TeX, Flash
+* [Wiris](http://www.wiris.net/) both MathML and TeX, also image output
 
 ### others
 
