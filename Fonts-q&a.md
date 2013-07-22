@@ -11,9 +11,9 @@ MathJax currently only supports two sets of fonts
 
 You can imagine that we would love to offer a wider support of fonts. However, the technological and legal restrictions make this difficult.
 
-### the next question: do I have to install these?
+### The next question: do I have to install these?
 
-That’s the best part: No. 
+That’s the best part: **No**. 
 
 MathJax is designed to “just work” -- no visitor to a website using MathJax is expected to have anything installed (well, ok, we do expect a [reasonably modern browser]() ;) ).
 
@@ -31,11 +31,9 @@ This has a practical benefit, too: when you visit a page using MathJax, MathJax 
 
 #### How would I install them if I wanted to?
 
-An experimental Windows installer for MathJax, STIX and Asana fonts:
-
-https://developer.mozilla.org/@api/deki/files/6388/=MathML-fonts.msi
-
-only tested on a 32-bits Windows 7 virtual machine, feedback is appreciated.
+* An experimental Windows installer for MathJax, STIX and Asana fonts: https://developer.mozilla.org/@api/deki/files/6388/=MathML-fonts.msi -- only tested on a 32-bits Windows 7 virtual machine, feedback is appreciated.
+* Mac OSX will come with STIX fonts preinstalled.
+* most Linux distributions have a package for STIX fonts and even MathJax fonts.
 
 See also
 
@@ -44,7 +42,7 @@ https://bugzilla.mozilla.org/show_bug.cgi?id=767725
 
 ### Why can’t I get the STIX fonts as webfonts?
 
-The STIX fonts are currently not available in a webfonts format. We’re working with the STIX group to create webfonts in the near future.
+The STIX fonts are currently not available in a webfonts format. We’re working with the STIX group to create webfonts.
 
 ### Why can’t I just use an arbitrary font like Arial or Comic Sans?
 
