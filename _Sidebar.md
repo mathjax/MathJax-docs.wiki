@@ -1,4 +1,4 @@
-### MathJax Docs Wiki
+**MathJax Docs Wiki**
 
 * [[Code Samples]], examples, macros, interaction with other javascript
 * [[docs.mathjax.org improvements]] for topics that already are in the docs, but maybe not well enough
