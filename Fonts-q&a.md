@@ -1,3 +1,5 @@
+> This is a draft
+
 ## A MathJax Q&A -- fonts
 
 A topic that comes up regularly on the MathJax user group, on Twitter or through email is fonts. Fonts (for the web) are in themselves a complicated topic and the added complexities of MathJax’s typesetting makes this not as easy to explain as you might think.
