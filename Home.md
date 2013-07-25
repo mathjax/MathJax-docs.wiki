@@ -6,6 +6,11 @@ For any questions and discussion about the docs-wiki, please discuss them on the
 
 If you're new and just want to help, then start by [[Wiki How-to: Categorizing pages]] listed as uncategorized below.
 
+
+## Licensing
+
+The documentation repository and the wiki are license under Apache License 2, see https://github.com/mathjax/MathJax-docs
+
 ## Top level categories
 
 * [[Code Samples]], examples, macros, interaction with other javascript
