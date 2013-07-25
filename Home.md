@@ -6,6 +6,13 @@ For any questions and discussion about the docs-wiki, please discuss them on the
 
 If you're new and just want to help, then start by [[Wiki How-to: Categorizing pages]] listed as uncategorized below.
 
+## Top level categories
+
+* [[Code Samples]], examples, macros, interaction with other javascript
+* [[docs.mathjax.org improvements]] for topics that already are in the docs, but maybe not well enough
+* [[docs.mathjax.org additions]] for proposals and drafts for additions to the docs.
+
+
 
 ## License
 
@@ -24,11 +31,7 @@ Just like MathJax, this documentation wiki is license under Apache License, Vers
 > WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 > See the License for the specific language governing permissions and
 > limitations under the License.
-## Top level categories
 
-* [[Code Samples]], examples, macros, interaction with other javascript
-* [[docs.mathjax.org improvements]] for topics that already are in the docs, but maybe not well enough
-* [[docs.mathjax.org additions]] for proposals and drafts for additions to the docs.
 
 ## Uncategorized pages
 
