@@ -7,10 +7,23 @@ For any questions and discussion about the docs-wiki, please discuss them on the
 If you're new and just want to help, then start by [[Wiki How-to: Categorizing pages]] listed as uncategorized below.
 
 
-## Licensing
+## License
 
-The documentation repository and the wiki are license under Apache License 2, see https://github.com/mathjax/MathJax-docs
+Just like MathJax, this documentation wiki is license under Apache License, Version 2.0. All contributions are made under this license.
 
+> Copyright (c) 2009-2013 The MathJax Consortium
+> 
+> Licensed under the Apache License, Version 2.0 (the "License");
+> you may not use this file except in compliance with the License.
+> You may obtain a copy of the License at
+> 
+>  http://www.apache.org/licenses/LICENSE-2.0
+> 
+> Unless required by applicable law or agreed to in writing, software
+> distributed under the License is distributed on an "AS IS" BASIS,
+> WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+> See the License for the specific language governing permissions and
+> limitations under the License.
 ## Top level categories
 
 * [[Code Samples]], examples, macros, interaction with other javascript
