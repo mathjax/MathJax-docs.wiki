@@ -17,3 +17,4 @@ Use this page to collect proposals and drafts for new pages to be added to docs.
 * [[List of math search engines]]
 * [[Tutorial Extension Authoring]]
 * [[Fonts Q&A]]
+* [[MathJax server side]]
