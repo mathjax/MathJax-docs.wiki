@@ -63,7 +63,6 @@ Please remove pages that you've linked to on a top-level category page.
 -   **[Expanding AsciiMath syntax](/mathjax/mathjax-docs/wiki/Expanding-AsciiMath-syntax)**
 -   **[External MathML files with object does not work with MathJax](/mathjax/mathjax-docs/wiki/External-MathML-files-with--object--does-not-work-with-MathJax)**
 -   **[Getting the height of a div after typesetting some math in the div](/mathjax/mathjax-docs/wiki/Getting-the-height-of-a-div-after-typesetting-some-math-in-the-div)**
--   **[head.js and require.js and MathJax](/mathjax/mathjax-docs/wiki/head.js-and-require.js-and-MathJax)**
 -   **[Hide render statusbar](/mathjax/mathjax-docs/wiki/Hide-render-statusbar)**
 -   **[Hiding content until typesetting is complete](/mathjax/mathjax-docs/wiki/Hiding-content-until-typesetting-is-complete)**
 -   **[Hooking in to the typesetting percent complete number](/mathjax/mathjax-docs/wiki/Hooking-in-to-the-typesetting-percent-complete-number)**
