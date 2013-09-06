@@ -18,3 +18,4 @@ Use this page to collect proposals and drafts for new pages to be added to docs.
 * [[Tutorial Extension Authoring]]
 * [[Fonts Q&A]]
 * [[MathJax server side]]
+* [[List of general purpose graphics JavaScript libraries]]
