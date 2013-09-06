@@ -6,7 +6,7 @@ Since MathJax's internal format is MathML, such extensions have to either expand
 
 As an example for an extension that extends MathJax's internal format, see [XYjax](http://sonoisa.github.io/xyjax/xyjax.html), an partial XYpic implementation.
 
-As an example for a library working "around" MathJax, see [Mathapedia](https://mathapedia.com/).
+As an example for a library working "around" MathJax, see [Mathapedia](https://mathapedia.com/), a PStricks implementation (with interactive enhancements).
 
 It's entirely reasonable that SVG could become part of MathJax internal format in the long term.
 
