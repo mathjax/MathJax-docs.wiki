@@ -1,0 +1,31 @@
+The following libraries are graphics libraries that could be the base for graphical enhancements of MathJax. The vary from general purpose to data visualization to graphing tools.
+
+## General purpose
+
+* http://paperjs.org Paperjs (MIT license)
+* http://processingjs.org Processing.js
+* http://raphaeljs.com Raphael (MIT license)
+
+* http://code.google.com/p/cakejs/ Cakejs (MIT license)
+* http://createjs.com/ CreateJS  (MIT license)
+* http://fabricjs.com/ Fabric.js (MIT license)
+* http://jsdraw2dx.jsfiction.com jsDraw2DX (GNU Lesser General Public License)
+* http://jsgl.org JSGL (GNU Lesser General Public License version 3.0)
+* http://kineticjs.com/ KineticJS (MIT license or GNU General Public License version 2.0)
+* http://ocanvas.org/ oCanvas
+* http://zinoui.com/demos/canvas ZinoCanvas (dual GNU GPLv3 and Commercial)
+
+## Data Visualization
+
+* http://d3js.org/ Data-Driven Documents (BSD license) 
+* http://dojotoolkit.org dojox.gfx Dojo Toolkit (dual BSD and AFL license)
+* http://gojs.net GoJS
+
+
+Graphing
+* http://www.flotcharts.org/ Flot
+
+Sources:
+http://en.wikipedia.org/wiki/JavaScript_graphics_library
+http://sixrevisions.com/javascript/20-fresh-javascript-data-visualization-libraries/
+http://www.creativebloq.com/design-tools/data-visualization-712402
