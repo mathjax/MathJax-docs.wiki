@@ -12,7 +12,7 @@ It's entirely reasonable that SVG could become part of MathJax internal format i
 
 ## A third approach
 
-There are many powerful graphics libraries out there, see the [List of general purpose graphics JavaScript libraries]]. 
+There are many powerful graphics libraries out there, see the [[List of general purpose graphics JavaScript libraries]]. 
 
 Implementing the syntax of an established TeX package as an API on top of such packages is a sensible compromise for writing an extension as the more complex task of maintaining the rendering is outsourced to a stable project. 
 
