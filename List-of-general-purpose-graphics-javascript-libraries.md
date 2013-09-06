@@ -15,6 +15,11 @@ The following libraries are graphics libraries that could be the base for graphi
 * http://ocanvas.org/ oCanvas
 * http://zinoui.com/demos/canvas ZinoCanvas (dual GNU GPLv3 and Commercial)
 
+
+## Geometry 
+
+* http://jsxgraph.uni-bayreuth.de/wp/ JSXgraph
+
 ## Data Visualization
 
 * http://d3js.org/ Data-Driven Documents (BSD license) 
@@ -22,10 +27,22 @@ The following libraries are graphics libraries that could be the base for graphi
 * http://gojs.net GoJS
 
 
-Graphing
-* http://www.flotcharts.org/ Flot
+## Graphing
 
-Sources:
-http://en.wikipedia.org/wiki/JavaScript_graphics_library
-http://sixrevisions.com/javascript/20-fresh-javascript-data-visualization-libraries/
-http://www.creativebloq.com/design-tools/data-visualization-712402
+* http://g.raphaeljs.com/ graphael
+* http://www.flotcharts.org/ Flot
+* http://www.icharts.net/ iCharts
+* http://www.highcharts.com/ HighCharts
+* http://jpgraph.net/ JPGraph
+* http://philogb.github.io/jit/ InfoVis toolkit
+* http://www-958.ibm.com/software/data/cognos/manyeyes/ Many Eyes
+* http://www.jqplot.com/ jqPlot
+* [jquery Visualize](http://www.filamentgroup.com/lab/update_to_jquery_visualize_accessible_charts_with_html5_from_designing_with/)
+* 
+
+
+### Sources
+
+* http://en.wikipedia.org/wiki/JavaScript_graphics_library
+* http://sixrevisions.com/javascript/20-fresh-javascript-data-visualization-libraries/
+* http://www.creativebloq.com/design-tools/data-visualization-712402
