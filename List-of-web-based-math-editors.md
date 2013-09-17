@@ -14,6 +14,7 @@ Since not all of these use MathJax, it's not clear where to put them. But it's a
 * [sharemath.com](http://sharemath.com) both MathML and TeX, Flash
 * [Wiris](http://www.wiris.net/) both MathML and TeX, also image output
 * [fMath](http://fmath.info/), TeX, MathML, also image output; requires Flash, Java.
+* [VisionObjects Web Equation](http://webdemo.visionobjects.com/home.html#equation), using handwriting recognition, LaTeX, MathML output as well as Desmos and Wolfram Alpha integration. The technology can be integrated into iOS and Android apps, see [1](https://itunes.apple.com/app/myscript-mathpad/id674996719), [2](https://itunes.apple.com/us/app/math-ink/id596393352). 
 
 ### others
 
