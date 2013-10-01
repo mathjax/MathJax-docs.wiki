@@ -4,5 +4,5 @@ This page collects pages that are designed to improve existing pages at docs.mat
 
 ## re-writes
 
-* [[a page name]]
+* [[Using MathJax in popular web platforms]]
 * [[another page name]]
