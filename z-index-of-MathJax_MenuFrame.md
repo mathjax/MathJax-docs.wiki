@@ -17,3 +17,6 @@ MathJax.Hub.Register.StartupHook("MathMenu Ready",function () {
 before the script call that loads `MathJax.js`.  Substitute whatever z-index you need.
 
 Davide
+
+This solution may have problems:
+https://moodle.org/mod/forum/discuss.php?d=239658#p1043269
