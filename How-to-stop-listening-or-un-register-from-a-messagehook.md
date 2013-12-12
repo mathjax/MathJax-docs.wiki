@@ -19,3 +19,7 @@ though I don't recommend doing it within the hook function itself (as that may t
 	setTimeout(function () {MathJax.Hub.signal.hooks["End Process"].Remove(myHook)},0);
 
 however.
+
+---
+
+See also https://github.com/mathjax/MathJax/issues/693
