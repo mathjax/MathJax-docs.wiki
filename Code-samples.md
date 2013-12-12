@@ -15,3 +15,4 @@ are reduced and documented examples.
 
 * [[macro: Arc symbol under, over]]
 * [[another cleaner page name]]
+* [[using different MathJax renderers on one page]]
