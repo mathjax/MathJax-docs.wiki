@@ -9,10 +9,9 @@ The goal of this documentation is to allow developers to include MathJax efficie
 To start from scratch, we grab a fresh MathJax copy from [github](https://github.com/mathjax/MathJax/); at time of writing this is the `v2.2-latest` branch.
 
 ```
-git clone https://github.com/mathjax/MathJax/tree/v2.2-latest
+git clone https://github.com/mathjax/MathJax.git
 git checkout -b v2.2latest origin/v2.2-latest
 ```
-
 
 ### The directory structure
 
