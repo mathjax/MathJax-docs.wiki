@@ -8,7 +8,7 @@ Thank you both, Peter and Davide, for all your help.  I was able to locate the e
 
 In case anyone is curious, the function that breaks with Mathjax enabled is shown below. The error occurs on the line indicated as "Call to undefined function (line 869 of /sites/all/modules/field_collection/field_collection.module)" which works fine when MathJax is uninstalled or disabled.
 
-```
+``` php
 /**
  * Implements hook_field_formatter_view().
  */
