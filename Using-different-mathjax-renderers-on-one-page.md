@@ -20,10 +20,10 @@ Here is an example that does the former:
 	</head>
 	<body>
 	<p id="HTMLCSS-output">
-	This is HTML-CSS math: \[x+1\over x-1\]
+	This is HTML-CSS math: \​[x+1\over x-1\​]
 	</p>
 	<p id="SVG-output">
-	This is SVG math: \[x+1\over x-1\]
+	This is SVG math: \​[x+1\over x-1\​]
 	</p>
 	</body>
 	</html>
