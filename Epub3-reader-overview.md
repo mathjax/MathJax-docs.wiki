@@ -6,7 +6,7 @@ MathJax enables EPUB reading systems to overcome these limitations without havin
 
 The following table gives an overview over EPUB reading systems and their MathML support.
 
-> > Please help us improve this table via the comments!
+> Please help us improve this tabl!
 
 **Note on Webkit:** Safari supports  **7%** Presentation MathML according to [W3C test results](http://www.w3.org/Math/testsuite/results/tests.html) (compared to 98% for MathJax). Other Webkit browsers do not activate Webkit's MathML support and support virtually no MathML.
 
