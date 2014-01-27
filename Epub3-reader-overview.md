@@ -12,7 +12,7 @@ The following table gives an overview over EPUB reading systems and their MathML
 
 
 |       Name      |    EPUB        | MathML support |  Platform |   notes     |
-|:--------------- |:---------------|:---------------|:---------------:|
+|:--------------- |:---------------|:---------------|:----------|------------:|
 | [Adobe Digital Editions](http://www.adobe.com/products/digitaleditions/) | EPUB3 [partial](http://labs.adobe.com/technologies/digitaleditions1-8/) | no [cf. BISG](http://www.bisg.org/what-we-do-12-152-epub-30-support-grid.php) | Windows, Mac |  |
 | [Aldiko](http://www.aldiko.com/) | EPUB2? | no | Android| | 
 | [Azardi Online](http://azardi.infogridpacific.com/azardi-online.html) |   EPUB3  | yes [via MathJax](http://azardi.infogridpacific.com/) | web-based    |   |
