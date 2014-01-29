@@ -17,3 +17,4 @@ are reduced and documented examples.
 * [[another cleaner page name]]
 * [[using different MathJax renderers on one page]]
 * [[How to stop listening or un-Register from a MessageHook]]
+* [[Workaround: input fields in MathML+HTML5]]
