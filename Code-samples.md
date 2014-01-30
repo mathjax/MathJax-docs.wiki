@@ -14,7 +14,7 @@ Rough drafts are simply copied over from the user group, stackoverflow etc.
 are reduced and documented examples.
 
 * [[macro: Arc symbol under, over]]
-* [[another cleaner page name]]
 * [[using different MathJax renderers on one page]]
 * [[How to stop listening or un-Register from a MessageHook]]
 * [[Workaround: input fields in MathML+HTML5]]
+* [[How to: typeset inline equations before display equations]]
