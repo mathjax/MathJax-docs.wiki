@@ -2,8 +2,7 @@ From http://stackoverflow.com/questions/14610821/apply-mathjax-to-arbitrary-elem
 
 The following defines a new preprocessor that looks for your images and extracts the math from the ALT tags. This assumes you use $...$ for in-line math and $$...$$ for displayed math.
 
-This code removed the image when it converts it to the MathJax <script> tag. It would be possible to move the image to a preview span where it will show up until MathJax processes the TeX code. That is a bit more sophisticated, but could be done with a little more work. I'll leave that to the interested reader. :-)
-
+This code removed the image when it converts it to the MathJax <script> tag. It would be possible to move the image to a preview span where it will show up until MathJax processes the TeX code. That is a bit more sophisticated, but could be done with a little more work. 
 
 
     <script type="text/x-mathjax-config">
@@ -24,4 +23,4 @@ This code removed the image when it converts it to the MathJax <script> tag. It 
           }
         };
         MathJax.Hub.Register.PreProcessor(["PreProcess",MathJax.Extension.myImg2jax]);
-        </script>
+    </script>
