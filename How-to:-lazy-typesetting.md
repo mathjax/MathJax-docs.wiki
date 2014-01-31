@@ -1,0 +1,1 @@
+An script can be found at https://github.com/Dashed/mathjax-lazyload 
