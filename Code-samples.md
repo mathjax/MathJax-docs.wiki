@@ -18,3 +18,4 @@ are reduced and documented examples.
 * [[How to stop listening or un-Register from a MessageHook]]
 * [[Workaround: input fields in MathML+HTML5]]
 * [[How to: typeset inline equations before display equations]]
+* [[How to: lazy typesetting]]
