@@ -133,19 +133,33 @@ If SVG is used, the `fonts` folder can be removed completely (the SVG output jax
 Depending on the trimming so far, some MathJax extensions can be removed.
 
 `extensions/HTML-CSS/` -- contains extensions only used in conjunction with the HTML-CSS output.
+
 `extensions/MathML/` -- contains extensions only used in conjunction with the MathML input.
+
 `extensions/TeX/` -- contains extensions only used in conjunction with the TeX input.
+
 `extensions/asciimath2jax.js` -- the asciimath preprocessor
+
 `extensions/FontWarnings.js` -- should not be removed
+
 `extensions/HelpDialog.js` -- should not be removed
+
 `extensions/jsMath2jax.js` -- the jsmath preprocessor
+
 `extensions/MatchWebFonts.js` -- an extension to improve font size matching
+
 `extensions/MathEvents.js` -- should not be removed
+
 `extensions/MathMenu.js` -- should not be removed
+
 `extensions/MathZoom.js` -- should not be removed
+
 `extensions/mml2jax.js` -- the MathML input preprocessor
+
 `extensions/Safe.js`  -- an extension for limiting potentially harmful input
+
 `extensions/tex2jax.js` -- the TeX/LaTeX input preprocessor
+
 `extensions/toMathML.js` -- an extension for generating MathML
 
 
