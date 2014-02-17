@@ -39,6 +39,9 @@ The following libraries are graphics libraries that could be the base for graphi
 * [jquery Visualize](http://www.filamentgroup.com/lab/update_to_jquery_visualize_accessible_charts_with_html5_from_designing_with/)
 * 
 
+### Graphs
+
+* [Sigma.js](https://github.com/jacomyal/sigma.js), a JavaScript library dedicated to graph drawing
 
 ### Sources
 
