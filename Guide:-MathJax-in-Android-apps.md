@@ -7,8 +7,9 @@ This page collects best practices for few Android applications using MathJax.
 
 ## General advice
 
+* HTML-CSS works on Android 2.1+.
+* For Android 3+, use SVG output -- to avoid https://github.com/mathjax/MathJax/issues/403 and get better performance on older devices.
 * keep a slim copy of MathJax in your app for offline use and loading speed -- see [[Guide: reducing size of a MathJax installation]]
-* For Android 3+, use SVG output -- to avoid https://github.com/mathjax/MathJax/issues/403 and get better performance on older devices. HTML-CSS works on Android 2.1+.
 * configure MathJax to use automatic linebreaking for small viewports -- http://docs.mathjax.org/en/latest/options/SVG.html
 * Render content dynamically to improve user experience, e.g., only a few viewports -- http://docs.mathjax.org/en/latest/typeset.html.
 
