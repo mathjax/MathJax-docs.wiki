@@ -22,3 +22,4 @@ Use this page to collect proposals and drafts for new pages to be added to docs.
 * [[Advice on writing a graphics extension for MathJax]]
 * [[List of general purpose graphics JavaScript libraries]]
 * [[Advice on CSS clashes]]
+* [[Guide: including MathJax in an Android application]]
