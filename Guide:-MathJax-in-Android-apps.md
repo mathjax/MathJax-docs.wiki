@@ -3,7 +3,7 @@ This page collects best practices for few Android applications using MathJax.
 ## Sample apps
 
 * [@leathrum's MathJax sample apps](https://github.com/leathrum/android-apps)
-
+* see also http://www.mathjax.org/community/mathjax-in-use/mathjax-in-use-the-complete-list/
 
 ## General advice
 
