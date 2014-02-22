@@ -21,3 +21,4 @@ are reduced and documented examples.
 * [[How to: lazy typesetting]]
 * [[How to: using images with TeX in their alt or title tags as input]]
 * [[How to: MathJax in a JQueryUI ToolTip]]
+* [[How to: MathJax CDN fallback]]
