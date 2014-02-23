@@ -14,7 +14,7 @@ AsciiMath doesn't have a command for obtaining bold-italic letters, but you can 
 </script>
 ```
 
-to your HTML file somewhere before the script that loads `MathJax.js` itself.  Then you can use `mathbf(m)` to obtain the bold-italic "m" that you are looking for.
+to your HTML file somewhere before the script that loads `MathJax.js` itself.  Then you can use `mathbi(m)` to obtain the bold-italic "m" that you are looking for.
 
 Davide
 
