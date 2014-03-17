@@ -4,7 +4,7 @@ Since not all of these use MathJax, it's not clear where to put them. But it's a
 * [OERpub editor](http://oerpub.github.io/Aloha-Editor/) open source, Aloha-plugin, not quite wysiwyg, supported by OERpub, ConneXions and others.
 * ([MathEditor](http://ubermeatshield.github.com/MathEditor/), currently removed, might become open source again)
 * [FireMath](http://www.firemath.info/), a MathML 2 editor realized as a Firefox extension.
-* [CKeditor MathJax addon]http://ckeditor.com/addon/mathjax)
+* [CKeditor MathJax addon](http://ckeditor.com/addon/mathjax)
 
 ### commercial
 
