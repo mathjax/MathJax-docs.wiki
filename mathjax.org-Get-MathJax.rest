@@ -11,7 +11,7 @@ MathJax yourself, and you can begin using MathJax right away.
 
 The CDN will automatically arrange for your readers to download MathJax
 files from a fast, nearby server.  And since bug fixes and patches are
- deployed to the CDN as soon as they become available, your pages will
+deployed to the CDN as soon as they become available, your pages will
 always be up to date with the latest browser and devices.
 
 For more information, see:
