@@ -6,3 +6,8 @@ This page collects pages that are designed to improve existing pages at docs.mat
 
 
 * [[another page name]]
+
+## move from mathjax.org to docs
+
+* [[mathjax.org FAQ]]
+* [[mathjax.org Get MathJax]]
