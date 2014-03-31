@@ -10,10 +10,8 @@ For screenshots, we suggest to visit mathjax.org/samples at browsershots.org or 
 |Safari|2.0 and later (MacOSX, Windows)||
 |Opera|9.5 and later (Windows, MacOS, Linux)||
 |Konqueror|4.x and later (Linux)|Not tested with older versions.|
-|Gecko browsers
- (Galeon, Camino)||Not systematically tested, but should be like Firefox.|
-|WebKit browsers
- (iCab, OmniWeb)||Not systematically tested, but should be like Safari.|
+|Gecko browsers (Galeon, Camino)||Not systematically tested, but should be like Firefox.|
+|WebKit browsers  (iCab, OmniWeb)||Not systematically tested, but should be like Safari.|
 |iPad/iPhone/iTouch|All iOS versions||
 |Android stock browser|v2.1 and later||
 |BlackBerry|OS 6 and later||
