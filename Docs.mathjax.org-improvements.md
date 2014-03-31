@@ -12,3 +12,4 @@ This page collects pages that are designed to improve existing pages at docs.mat
 * [[mathjax.org FAQ]]
 * [[mathjax.org Get MathJax]]
 * [[mathjax.org Browser Compatibility]]
+* [[mathjax.org Badges and Logos]]
