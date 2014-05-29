@@ -7,6 +7,7 @@ Since not all of these use MathJax, it's not clear where to put them. But it's a
 * [CKeditor MathJax addon](http://ckeditor.com/addon/mathjax)
 * [JSWaves](https://github.com/gh-accessibility/JSWAVES).
 * [Mathslate tinymce/moodle editor](https://github.com/dthies/moodle-editor_tinymce-mathslate), see also [this](https://moodle.org/mod/forum/discuss.php?d=255377).
+* [tinymce plugin](https://github.com/efloti/plugin-mathjax-pour-tinymce)
 * [Instant Preview for HTML textareas](http://checkmyworking.com/2012/06/instant-mathjax-preview-of-latex-typed-into-html-textareas/) (works with tinymce)
 
 ### commercial
