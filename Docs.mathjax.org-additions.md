@@ -11,7 +11,6 @@ Use this page to collect proposals and drafts for new pages to be added to docs.
 ## Drafts
 
 * [[CDN Q&A]]
-* [[epub3 reader overview]]
 * [[Guide: reducing size of a MathJax installation]]
 * [[List of web based math editors]]
 * [[List of math search engines]]
