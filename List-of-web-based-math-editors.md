@@ -22,6 +22,6 @@ Since not all of these use MathJax, it's not clear where to put them. But it's a
 * [mathaway](https://mathway.com/)
 
 ### others
-
+* [MathJQ] (http://mathjq.com/ ) combine Mathquill and MathJax. support MathML,Latex and image output
 * [MathEdit](http://mathedit.org/download.html) not sure if alive or which license is used.
 * [Kamma](http://hristo.oskov.com/projects/Kamma/), not sure if alive or which license is used. 
