@@ -8,7 +8,7 @@ Since not all of these use MathJax, it's not clear where to put them. But it's a
 * [JSWaves](https://github.com/gh-accessibility/JSWAVES).
 * [Mathslate tinymce/moodle editor](https://github.com/dthies/moodle-editor_tinymce-mathslate), see also [this](https://moodle.org/mod/forum/discuss.php?d=255377). Not quite an "editor": [@efloti's tinymce plugin](https://github.com/efloti/plugin-mathjax-pour-tinymce), [@dthies's tinymce plugin](https://github.com/dthies/tinymce4-mathslate).
 * [Instant Preview for HTML textareas](http://checkmyworking.com/2012/06/instant-mathjax-preview-of-latex-typed-into-html-textareas/) (works with tinymce)
-* [MathJQ] (http://mathjq.com/ ) combine Mathquill and MathJax. support MathML,Latex and image output
+* [MathJQ] (http://mathjq.com/ ) WYSIWYG editor, combine Mathquill and MathJax. support MathML,Latex and image output
 ### commercial
 
 * [formulasheet.com](http://formulasheet.com) unclear if available as plugin
