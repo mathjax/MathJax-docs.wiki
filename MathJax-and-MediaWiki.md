@@ -1,0 +1,1 @@
+The official [MediaWiki Math Extension](https://www.mediawiki.org/wiki/Extension:Math) is now the preferred way and includes MathJax client and server-side. The older MathJax extension is obsolete.
