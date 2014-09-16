@@ -1,14 +1,13 @@
-# MathJax-node
+# Use MathJax-node
 
-Check out https://github.com/mathjax/MathJax-node for using MathJax with nodejs.
+We have developed https://github.com/mathjax/MathJax-node for using MathJax with nodejs. This way you can generate SVG or MathML.
+
+Mathjax-node has been incorporated into [Mathoid](https://github.com/gwicke/mathoid) which is part of MediaWiki's Math Extension. (Mathoid used to be based on SVGTeX.)
 
 
-## For historic value:
+### For historic value: older projects
 
-MathJax has been successfully used in server side javascript runners. However, MathJax conversion and rendering process currently depends on the DOM and, really, a supported browser engine.
-
-The best results have been done using phantom.js. Here are a few projects that have implemented such a process.
+Older projects using phantom.js.
 
 * [SVGTeX](https://github.com/agrbin/svgtex/), with its [how to](https://github.com/agrbin/svgtex/wiki).
-* [Mathoid](https://github.com/gwicke/mathoid), a fork of SVGTeX by Wikimedia developers.
 * [oer.exports](https://github.com/philschatz/oer.exports), converting MathML to SVG and adding speech-text via ChromeVox.
