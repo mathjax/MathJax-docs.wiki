@@ -1,3 +1,10 @@
+# MathJax-node
+
+Check out https://github.com/mathjax/MathJax-node for using MathJax with nodejs.
+
+
+## For historic value:
+
 MathJax has been successfully used in server side javascript runners. However, MathJax conversion and rendering process currently depends on the DOM and, really, a supported browser engine.
 
 The best results have been done using phantom.js. Here are a few projects that have implemented such a process.
