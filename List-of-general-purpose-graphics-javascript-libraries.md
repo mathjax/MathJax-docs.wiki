@@ -4,6 +4,7 @@ The following libraries are graphics libraries that could be the base for graphi
 
 * http://paperjs.org Paperjs (MIT license)
 * http://processingjs.org Processing.js
+* http://p5js.org/ p5.js
 * http://raphaeljs.com Raphael (MIT license)
 * http://code.google.com/p/cakejs/ Cakejs (MIT license)
 * http://createjs.com/ CreateJS  (MIT license)
