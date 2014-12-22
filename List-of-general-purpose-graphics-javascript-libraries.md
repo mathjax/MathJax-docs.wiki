@@ -25,7 +25,7 @@ The following libraries are graphics libraries that could be the base for graphi
 * http://d3js.org/ Data-Driven Documents (BSD license) 
 * http://dojotoolkit.org dojox.gfx Dojo Toolkit (dual BSD and AFL license)
 * http://gojs.net GoJS
-
+* http://gionkunz.github.io/chartist-js/ Chartist (see also this (smashing magazine article](http://www.smashingmagazine.com/2014/12/16/chartist-js-open-source-library-responsive-charts/)) 
 
 ## Graphing
 
