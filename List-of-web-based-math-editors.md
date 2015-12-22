@@ -10,6 +10,7 @@ Since not all of these use MathJax, it's not clear where to put them. But it's a
 * [Instant Preview for HTML textareas](http://checkmyworking.com/2012/06/instant-mathjax-preview-of-latex-typed-into-html-textareas/) (works with tinymce)
 * [MathQuill](http://mathquill.com)
 * [StackEdit](https://stackedit.io) In-browser Markdown Editor, with complete MathJax support.
+* [EquationEditor](http://camdenre.github.io/src/app/html/EquationEditor) MIT License, HTML Based, uses MathJax fonts.
 
 ### commercial
 * [MathJQ] (http://mathjq.com/ ) Free WYSIWYG math editor, combine Mathquill and MathJax, support MathML,Latex and image output
