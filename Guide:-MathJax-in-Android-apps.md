@@ -15,3 +15,5 @@ This page collects best practices for few Android applications using MathJax.
 ## Third party tools
  
 * For a "lazy typesetting" tool, see [[How to: lazy typesetting]]
+* Mathjax View 
+https://github.com/kexanie/MathView
