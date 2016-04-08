@@ -6,7 +6,7 @@ Since not all of these use MathJax, it's not clear where to put them. But it's a
 * [FireMath](http://www.firemath.info/), a MathML 2 editor realized as a Firefox extension.
 * [CKeditor MathJax addon](http://ckeditor.com/addon/mathjax)
 * [JSWaves](https://github.com/gh-accessibility/JSWAVES).
-* [Mathslate tinymce/moodle editor](https://github.com/dthies/moodle-editor_tinymce-mathslate), see also [this](https://moodle.org/mod/forum/discuss.php?d=255377). Not quite an "editor": [@efloti's tinymce plugin](https://github.com/efloti/plugin-mathjax-pour-tinymce), [@dthies's tinymce plugin](https://github.com/dthies/tinymce4-mathslate).
+* [Mathslate tinymce/moodle editor](https://github.com/dthies/moodle-editor_tinymce-mathslate), see also [this](https://moodle.org/mod/forum/discuss.php?d=255377). Not quite an "editor": [@efloti's tinymce plugin](https://githmub.com/efloti/plugin-mathjax-pour-tinymce), [@dthies's tinymce plugin](https://github.com/dthies/tinymce4-mathslate).
 * [Instant Preview for HTML textareas](http://checkmyworking.com/2012/06/instant-mathjax-preview-of-latex-typed-into-html-textareas/) (works with tinymce)
 * [MathQuill](http://mathquill.com)
 * [StackEdit](https://stackedit.io) In-browser Markdown Editor, with complete MathJax support.
@@ -22,7 +22,7 @@ Since not all of these use MathJax, it's not clear where to put them. But it's a
 * [Wiris](http://www.wiris.net/) both MathML and TeX, also image output
 * [fMath](http://fmath.info/), TeX, MathML, also image output; requires Flash, Java.
 * [VisionObjects Web Equation](http://webdemo.myscript.com/#/demo/equation), using handwriting recognition, LaTeX, MathML output as well as Desmos and Wolfram Alpha integration. The technology can be integrated into iOS and Android apps, see [1](https://itunes.apple.com/app/myscript-mathpad/id674996719), [2](https://itunes.apple.com/us/app/math-ink/id596393352). 
-* [mathway](https://mathway.com/) (internal format: TeX)
+* [Mathway](https://mathway.com/) (internal format: TeX; uses MathJax for rendering)
 * [latex4technics](http://www.latex4technics.com/)  (internal format: TeX)
 
 ### others
