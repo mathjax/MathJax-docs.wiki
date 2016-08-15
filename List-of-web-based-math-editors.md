@@ -13,6 +13,7 @@ Since not all of these use MathJax, it's not clear where to put them. But it's a
 * [EquationEditor](http://camdenre.github.io/src/app/html/EquationEditor) MIT License, HTML Based, uses MathJax fonts.
 
 ### commercial
+* [iMathEQ] (http://www.imatheq.com/ ) WYSIWYG math editor, support MathML and image output
 * [MathJQ] (http://mathjq.com/ ) Free WYSIWYG math editor, combine Mathquill and MathJax, support MathML,Latex and image output
 * [formulasheet.com](http://formulasheet.com) unclear if available as plugin
 * [hostmath](http://hostmath.com) unclear if available as plugin
