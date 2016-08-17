@@ -2,7 +2,7 @@
 
 The MathJax docs-wiki has been created for the MathJax community at large and can be edited by anyone with a GitHub account. The [MathJax Team](https://github.com/mathjax?tab=members) will serve as informal moderators and has pre-populated the wiki to make it easier to contribute right away.
 
-For any questions and discussion about the docs-wiki, please discuss them on the [MathJax User Group](groups.google.com/forum/#!forum/mathjax-users) or use the [docs-wiki issue tracker](https://github.com/mathjax/mathjax-docs/issues).
+For any questions and discussion about the docs-wiki, please discuss them on the [MathJax User Group](https://groups.google.com/forum/#!forum/mathjax-users) or use the [docs-wiki issue tracker](https://github.com/mathjax/mathjax-docs/issues).
 
 If you're new and just want to help, then start by [[Wiki How-to: Categorizing pages]] listed as uncategorized below.
 
