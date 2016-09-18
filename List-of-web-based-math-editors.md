@@ -12,6 +12,7 @@ Since not all of these use MathJax, it's not clear where to put them. But it's a
 * [StackEdit](https://stackedit.io) In-browser Markdown Editor, with complete MathJax support.
 * [EquationEditor](http://camdenre.github.io/src/app/html/EquationEditor) MIT License, HTML Based, uses MathJax fonts.
 * [VisualEditor](https://en.wikipedia.org/wiki/Quadratic_equation?veaction=edit), Wikipedia's rich text editor, which has a built-in LaTeX editor for the [Math extension](https://www.mediawiki.org/wiki/Extension:Math). MIT License.
+* [Guppy](https://github.com/daniel3735928559/guppy) MIT licensed Javascript WYSIWYG math editor ([demo](http://daniel3735928559.github.io/guppy/))
 
 ### commercial
 * [iMathEQ] (http://www.imatheq.com/ ) WYSIWYG math editor, support MathML and image output
