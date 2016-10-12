@@ -14,6 +14,7 @@ The following libraries are graphics libraries that could be the base for graphi
 * http://kineticjs.com/ KineticJS (MIT license or GNU General Public License version 2.0)
 * http://ocanvas.org/ oCanvas
 * http://zinoui.com/demos/canvas ZinoCanvas (dual GNU GPLv3 and Commercial)
+* http://www.graphicsjs.org GraphicsJS (BSD license)
 
 
 ## Geometry 
@@ -26,6 +27,7 @@ The following libraries are graphics libraries that could be the base for graphi
 * http://dojotoolkit.org dojox.gfx Dojo Toolkit (dual BSD and AFL license)
 * http://gojs.net GoJS
 * http://gionkunz.github.io/chartist-js/ Chartist (see also this [smashing magazine article](http://www.smashingmagazine.com/2014/12/16/chartist-js-open-source-library-responsive-charts/)) 
+* http://www.anychart.com AnyChart
 
 ## Graphing
 
@@ -38,7 +40,6 @@ The following libraries are graphics libraries that could be the base for graphi
 * http://www-958.ibm.com/software/data/cognos/manyeyes/ Many Eyes
 * http://www.jqplot.com/ jqPlot
 * [jquery Visualize](http://www.filamentgroup.com/lab/update_to_jquery_visualize_accessible_charts_with_html5_from_designing_with/)
-* 
 
 ### Graphs
 
@@ -47,5 +48,6 @@ The following libraries are graphics libraries that could be the base for graphi
 ### Sources
 
 * http://en.wikipedia.org/wiki/JavaScript_graphics_library
+* https://en.wikipedia.org/wiki/Comparison_of_JavaScript_charting_frameworks
 * http://sixrevisions.com/javascript/20-fresh-javascript-data-visualization-libraries/
 * http://www.creativebloq.com/design-tools/data-visualization-712402
