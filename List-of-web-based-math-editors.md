@@ -1,6 +1,6 @@
 Since not all of these use MathJax, it's not clear where to put them. But it's a resource worth building.
 
-### open source.
+### Open source
 * [OERpub editor](http://oerpub.github.io/Aloha-Editor/) open source, Aloha-plugin, not quite wysiwyg, supported by OERpub, ConneXions and others.
 * ([MathEditor](http://ubermeatshield.github.com/MathEditor/), currently removed, might become open source again)
 * [FireMath](http://www.firemath.info/), a MathML 2 editor realized as a Firefox extension.
@@ -14,7 +14,7 @@ Since not all of these use MathJax, it's not clear where to put them. But it's a
 * [VisualEditor](https://en.wikipedia.org/wiki/Quadratic_equation?veaction=edit), Wikipedia's rich text editor, which has a built-in LaTeX editor for the [Math extension](https://www.mediawiki.org/wiki/Extension:Math). MIT License.
 * [Guppy](https://github.com/daniel3735928559/guppy) MIT licensed Javascript WYSIWYG math editor ([demo](http://daniel3735928559.github.io/guppy/))
 
-### commercial
+### Commercial
 * [iMathEQ] (http://www.imatheq.com/ ) WYSIWYG math editor, support MathML and image output
 * [MathJQ] (http://mathjq.com/ ) Free WYSIWYG math editor, combine Mathquill and MathJax, support MathML,Latex and image output
 * [formulasheet.com](http://formulasheet.com) unclear if available as plugin
@@ -28,7 +28,7 @@ Since not all of these use MathJax, it's not clear where to put them. But it's a
 * [Mathway](https://mathway.com/) (internal format: TeX; uses MathJax for rendering)
 * [latex4technics](http://www.latex4technics.com/)  (internal format: TeX)
 
-### others
+### Others
 
 * [MathEdit](http://mathedit.org/download.html) not sure if alive or which license is used.
 * [Kamma](http://hristo.oskov.com/projects/Kamma/), not sure if alive or which license is used. 
