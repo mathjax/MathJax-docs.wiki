@@ -15,9 +15,9 @@ Since not all of these use MathJax, it's not clear where to put them. But it's a
 * [Guppy](https://github.com/daniel3735928559/guppy) MIT licensed Javascript WYSIWYG math editor ([demo](http://daniel3735928559.github.io/guppy/))
 
 ### Commercial
-* [Mathcha] (https://www.mathcha.io) Free powerful WYSIWYG math editor, support Normal Text editing, Math Symbols/Layouts, Diagram/Graph Drawing, can export to Latex (Math Mode only), save as Image or printing, and share your document with others
-* [iMathEQ] (http://www.imatheq.com/ ) WYSIWYG math editor, support MathML and image output
-* [MathJQ] (http://mathjq.com/ ) Free WYSIWYG math editor, combine Mathquill and MathJax, support MathML,Latex and image output
+* [Mathcha](https://www.mathcha.io) Free powerful WYSIWYG math editor, support Normal Text editing, Math Symbols/Layouts, Diagram/Graph Drawing, can export to Latex (Math Mode only), save as Image or printing, and share your document with others
+* [iMathEQ](http://www.imatheq.com/) WYSIWYG math editor, support MathML and image output
+* [MathJQ](http://mathjq.com/) Free WYSIWYG math editor, combine Mathquill and MathJax, support MathML,Latex and image output
 * [formulasheet.com](http://formulasheet.com) unclear if available as plugin
 * [hostmath](http://hostmath.com) unclear if available as plugin
 * [MathFlow](http://www.dessci.com/en/products/mathflow/) MathML only, Java
