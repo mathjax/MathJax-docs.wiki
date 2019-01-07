@@ -15,6 +15,7 @@ Since not all of these use MathJax, it's not clear where to put them. But it's a
 * [Guppy](https://github.com/daniel3735928559/guppy) MIT licensed Javascript WYSIWYG math editor ([demo](http://daniel3735928559.github.io/guppy/))
 * [VisualMathEditor](http://visualmatheditor.equatheque.net/) -  VisualMathEditor is a LaTeX, AscciMath and MathML editor developed in Javascript and HTML. It operates independently on the web or locally. It has many features and menus that help the equation-entry and allow their posting and backup. 
 * [MathLive](https://mathlive.io) Visual editor implementing the LaTeX layout. Round-trip LaTeX. Outputs LaTeX, MathML and MASTON (JSON Abstract Syntax tree). No third-party library dependencies. Accessible. Works on desktop and mobile. MIT License. https://github.com/arnog/mathlive 
+* [MathJax Editor](https://ianlucas.github.io/mathjax-editor/) A Mathematics equation editor on top of MathJax. MIT License.
 
 ### Commercial
 * [Mathcha](https://www.mathcha.io) Free powerful WYSIWYG math editor, support Normal Text editing, Math Symbols/Layouts, Diagram/Graph Drawing, can export to Latex (Math Mode only), save as Image or printing, and share your document with others
