@@ -2,6 +2,7 @@ The following libraries are graphics libraries that could be the base for graphi
 
 ## General purpose
 
+* http://mathcell.org MathCell (MIT license)
 * http://paperjs.org Paperjs (MIT license)
 * http://processingjs.org Processing.js
 * http://p5js.org/ p5.js
