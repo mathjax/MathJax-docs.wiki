@@ -1,4 +1,5 @@
 From https://groups.google.com/d/msg/mathjax-users/5VOt3rJXHms/X1_ovYTCm5MJ
+See also https://github.com/mathjax/MathJax/issues/2456 for an updated (MathJax v3) version.
 
 ---
 
