@@ -1,5 +1,8 @@
 Screen reading technology with support for mathematical content is still rare. This page collects information on existing solutions.
 
+### NVDA
+As of 2026.1.1, has MathCat built in.
+
 ### MathPlayer
 
 [MathPlayer](http://www.dessci.com/en/products/mathplayer/) by Design Science is the gold standard of math accessibility tools. MathPlayer is available as a plugin for Internet Explorer and also ships with several assistive technology solutions. 
